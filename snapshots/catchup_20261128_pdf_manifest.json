@@ -1,0 +1,493 @@
+{
+  "cutoff": "2026-11-28",
+  "official_index_url": "https://www.jra.go.jp/datafile/seiseki/report/2026.html",
+  "official_index_sha256": "a5af9c6b6f71d34eb2c23d5c01f48cd2c2499438cd80e7e85ed40f953d22e4e3",
+  "observed_at": "2026-11-28T10:18:12.628487+00:00",
+  "expected_scheduled_races": 360,
+  "retrieved_pdf_documents": 28,
+  "parsed_races": 336,
+  "parsed_runners": 4617,
+  "verified_field_and_rank_races": 320,
+  "verified_field_and_rank_rows": 4403,
+  "strict_identity_promoted_races": 0,
+  "missing_result_ids": [
+    {
+      "race_id": "202605050701",
+      "race_date": "2026-11-28",
+      "venue": "tokyo"
+    },
+    {
+      "race_id": "202605050702",
+      "race_date": "2026-11-28",
+      "venue": "tokyo"
+    },
+    {
+      "race_id": "202605050703",
+      "race_date": "2026-11-28",
+      "venue": "tokyo"
+    },
+    {
+      "race_id": "202605050704",
+      "race_date": "2026-11-28",
+      "venue": "tokyo"
+    },
+    {
+      "race_id": "202605050705",
+      "race_date": "2026-11-28",
+      "venue": "tokyo"
+    },
+    {
+      "race_id": "202605050706",
+      "race_date": "2026-11-28",
+      "venue": "tokyo"
+    },
+    {
+      "race_id": "202605050707",
+      "race_date": "2026-11-28",
+      "venue": "tokyo"
+    },
+    {
+      "race_id": "202605050708",
+      "race_date": "2026-11-28",
+      "venue": "tokyo"
+    },
+    {
+      "race_id": "202605050709",
+      "race_date": "2026-11-28",
+      "venue": "tokyo"
+    },
+    {
+      "race_id": "202605050710",
+      "race_date": "2026-11-28",
+      "venue": "tokyo"
+    },
+    {
+      "race_id": "202605050711",
+      "race_date": "2026-11-28",
+      "venue": "tokyo"
+    },
+    {
+      "race_id": "202605050712",
+      "race_date": "2026-11-28",
+      "venue": "tokyo"
+    },
+    {
+      "race_id": "202608050701",
+      "race_date": "2026-11-28",
+      "venue": "kyoto"
+    },
+    {
+      "race_id": "202608050702",
+      "race_date": "2026-11-28",
+      "venue": "kyoto"
+    },
+    {
+      "race_id": "202608050703",
+      "race_date": "2026-11-28",
+      "venue": "kyoto"
+    },
+    {
+      "race_id": "202608050704",
+      "race_date": "2026-11-28",
+      "venue": "kyoto"
+    },
+    {
+      "race_id": "202608050705",
+      "race_date": "2026-11-28",
+      "venue": "kyoto"
+    },
+    {
+      "race_id": "202608050706",
+      "race_date": "2026-11-28",
+      "venue": "kyoto"
+    },
+    {
+      "race_id": "202608050707",
+      "race_date": "2026-11-28",
+      "venue": "kyoto"
+    },
+    {
+      "race_id": "202608050708",
+      "race_date": "2026-11-28",
+      "venue": "kyoto"
+    },
+    {
+      "race_id": "202608050709",
+      "race_date": "2026-11-28",
+      "venue": "kyoto"
+    },
+    {
+      "race_id": "202608050710",
+      "race_date": "2026-11-28",
+      "venue": "kyoto"
+    },
+    {
+      "race_id": "202608050711",
+      "race_date": "2026-11-28",
+      "venue": "kyoto"
+    },
+    {
+      "race_id": "202608050712",
+      "race_date": "2026-11-28",
+      "venue": "kyoto"
+    }
+  ],
+  "errors": [
+    {
+      "session": [
+        "tokyo",
+        5,
+        7
+      ],
+      "date": "2026-11-28",
+      "reason": "NOT_IN_CURRENT_OFFICIAL_PDF_INDEX"
+    },
+    {
+      "session": [
+        "kyoto",
+        5,
+        7
+      ],
+      "date": "2026-11-28",
+      "reason": "NOT_IN_CURRENT_OFFICIAL_PDF_INDEX"
+    }
+  ],
+  "documents": [
+    {
+      "url": "https://www.jra.go.jp/datafile/seiseki/report/2026/2026-4tokyo8.pdf",
+      "sha256": "6c1cb0f1e38e9be3a0488e474f007bf15a3db5b9819870a6de3fb1744624f783",
+      "byte_count": 701537,
+      "fetched_at": "2026-11-28T10:17:15.328766+00:00",
+      "venue": "tokyo",
+      "meeting": 4,
+      "day": 8,
+      "date": "2026-10-24",
+      "parsed_races": 12,
+      "parser_error": null
+    },
+    {
+      "url": "https://www.jra.go.jp/datafile/seiseki/report/2026/2026-4kyoto8.pdf",
+      "sha256": "00c5780e854b88a3e9a849fe481dd209ec818e2758292c8142a4f7a3a9c091d8",
+      "byte_count": 690429,
+      "fetched_at": "2026-11-28T10:17:17.361238+00:00",
+      "venue": "kyoto",
+      "meeting": 4,
+      "day": 8,
+      "date": "2026-10-24",
+      "parsed_races": 12,
+      "parser_error": null
+    },
+    {
+      "url": "https://www.jra.go.jp/datafile/seiseki/report/2026/2026-4niigata3.pdf",
+      "sha256": "186ab5efbbcb342798607731f084c9177aa9a805b5cd5f9ce5271ca54165a264",
+      "byte_count": 701241,
+      "fetched_at": "2026-11-28T10:17:19.293139+00:00",
+      "venue": "niigata",
+      "meeting": 4,
+      "day": 3,
+      "date": "2026-10-24",
+      "parsed_races": 12,
+      "parser_error": null
+    },
+    {
+      "url": "https://www.jra.go.jp/datafile/seiseki/report/2026/2026-4tokyo9.pdf",
+      "sha256": "7e03dd70da512bc3ef71e34f97ca28f8f768cf128220dcc432f7662153ad7c85",
+      "byte_count": 674595,
+      "fetched_at": "2026-11-28T10:17:21.613254+00:00",
+      "venue": "tokyo",
+      "meeting": 4,
+      "day": 9,
+      "date": "2026-10-25",
+      "parsed_races": 12,
+      "parser_error": null
+    },
+    {
+      "url": "https://www.jra.go.jp/datafile/seiseki/report/2026/2026-4kyoto9.pdf",
+      "sha256": "b3ce83cc41fdfc6a96272ba4b0b2e72b00a3d96249a19f71f026e444782878fd",
+      "byte_count": 423308,
+      "fetched_at": "2026-11-28T10:17:23.449704+00:00",
+      "venue": "kyoto",
+      "meeting": 4,
+      "day": 9,
+      "date": "2026-10-25",
+      "parsed_races": 12,
+      "parser_error": null
+    },
+    {
+      "url": "https://www.jra.go.jp/datafile/seiseki/report/2026/2026-4niigata4.pdf",
+      "sha256": "98975822ffeb90e8c6cc49bc6fce8772458e87d062bd34a00113879cfb91b11c",
+      "byte_count": 895424,
+      "fetched_at": "2026-11-28T10:17:25.411866+00:00",
+      "venue": "niigata",
+      "meeting": 4,
+      "day": 4,
+      "date": "2026-10-25",
+      "parsed_races": 12,
+      "parser_error": null
+    },
+    {
+      "url": "https://www.jra.go.jp/datafile/seiseki/report/2026/2026-4tokyo10.pdf",
+      "sha256": "91e6516c46120807e14f8e876ee32a0e3a6ea019dcce161cd4850a0c0b940ac1",
+      "byte_count": 711106,
+      "fetched_at": "2026-11-28T10:17:27.483017+00:00",
+      "venue": "tokyo",
+      "meeting": 4,
+      "day": 10,
+      "date": "2026-10-31",
+      "parsed_races": 12,
+      "parser_error": null
+    },
+    {
+      "url": "https://www.jra.go.jp/datafile/seiseki/report/2026/2026-4kyoto10.pdf",
+      "sha256": "e959a8516332290864caabe50d45f222809ec7dfb70653cc7cba474a4677bd66",
+      "byte_count": 704653,
+      "fetched_at": "2026-11-28T10:17:29.396601+00:00",
+      "venue": "kyoto",
+      "meeting": 4,
+      "day": 10,
+      "date": "2026-10-31",
+      "parsed_races": 12,
+      "parser_error": null
+    },
+    {
+      "url": "https://www.jra.go.jp/datafile/seiseki/report/2026/2026-4tokyo11.pdf",
+      "sha256": "46bda86e74f7bf95426f831d8ff6ddc156f8e6982fc3eb5501c766267f76db03",
+      "byte_count": 750490,
+      "fetched_at": "2026-11-28T10:17:31.307006+00:00",
+      "venue": "tokyo",
+      "meeting": 4,
+      "day": 11,
+      "date": "2026-11-01",
+      "parsed_races": 12,
+      "parser_error": null
+    },
+    {
+      "url": "https://www.jra.go.jp/datafile/seiseki/report/2026/2026-4kyoto11.pdf",
+      "sha256": "b3fab5470ab821621e042e1654448ddfdb51ae4011b1bce0e45e8115b7ca2af5",
+      "byte_count": 726912,
+      "fetched_at": "2026-11-28T10:17:33.550837+00:00",
+      "venue": "kyoto",
+      "meeting": 4,
+      "day": 11,
+      "date": "2026-11-01",
+      "parsed_races": 12,
+      "parser_error": null
+    },
+    {
+      "url": "https://www.jra.go.jp/datafile/seiseki/report/2026/2026-5tokyo1.pdf",
+      "sha256": "7cf945b9be7dec8c217a864b46654dc093120e8d8844ccf728d82c186132e0d4",
+      "byte_count": 666865,
+      "fetched_at": "2026-11-28T10:17:35.626126+00:00",
+      "venue": "tokyo",
+      "meeting": 5,
+      "day": 1,
+      "date": "2026-11-07",
+      "parsed_races": 12,
+      "parser_error": null
+    },
+    {
+      "url": "https://www.jra.go.jp/datafile/seiseki/report/2026/2026-5kyoto1.pdf",
+      "sha256": "aba3140359b910416805f794e6b1a23c08a635529ce07c14274dc500645f0197",
+      "byte_count": 674834,
+      "fetched_at": "2026-11-28T10:17:37.636152+00:00",
+      "venue": "kyoto",
+      "meeting": 5,
+      "day": 1,
+      "date": "2026-11-07",
+      "parsed_races": 12,
+      "parser_error": null
+    },
+    {
+      "url": "https://www.jra.go.jp/datafile/seiseki/report/2026/2026-3fukushima1.pdf",
+      "sha256": "c3a6993553c383f6e809a257831b3a6f7964cf1f261cae60a190103b6fe432b4",
+      "byte_count": 715881,
+      "fetched_at": "2026-11-28T10:17:39.693799+00:00",
+      "venue": "fukushima",
+      "meeting": 3,
+      "day": 1,
+      "date": "2026-11-07",
+      "parsed_races": 12,
+      "parser_error": null
+    },
+    {
+      "url": "https://www.jra.go.jp/datafile/seiseki/report/2026/2026-5tokyo2.pdf",
+      "sha256": "599332e2561f766af615a69d9d87bb99c6d6bb2a508a95ad099c61bc330b2bfe",
+      "byte_count": 670979,
+      "fetched_at": "2026-11-28T10:17:42.050133+00:00",
+      "venue": "tokyo",
+      "meeting": 5,
+      "day": 2,
+      "date": "2026-11-08",
+      "parsed_races": 12,
+      "parser_error": null
+    },
+    {
+      "url": "https://www.jra.go.jp/datafile/seiseki/report/2026/2026-5kyoto2.pdf",
+      "sha256": "b174e9407f5ce49af84d8916cc36e2cdd6476e49b815a3a0a82fafbfd35e2880",
+      "byte_count": 685728,
+      "fetched_at": "2026-11-28T10:17:44.226613+00:00",
+      "venue": "kyoto",
+      "meeting": 5,
+      "day": 2,
+      "date": "2026-11-08",
+      "parsed_races": 12,
+      "parser_error": null
+    },
+    {
+      "url": "https://www.jra.go.jp/datafile/seiseki/report/2026/2026-3fukushima2.pdf",
+      "sha256": "6a60c60ce6f2a2390b54d208ab607f076a2216909d82821994b3732c06d0eef2",
+      "byte_count": 445518,
+      "fetched_at": "2026-11-28T10:17:46.325937+00:00",
+      "venue": "fukushima",
+      "meeting": 3,
+      "day": 2,
+      "date": "2026-11-08",
+      "parsed_races": 12,
+      "parser_error": null
+    },
+    {
+      "url": "https://www.jra.go.jp/datafile/seiseki/report/2026/2026-5tokyo3.pdf",
+      "sha256": "b7dc84de4cc904070d2247214f0754a69f0e09ccd37e40479fb57de12caa54b3",
+      "byte_count": 718025,
+      "fetched_at": "2026-11-28T10:17:48.709387+00:00",
+      "venue": "tokyo",
+      "meeting": 5,
+      "day": 3,
+      "date": "2026-11-14",
+      "parsed_races": 12,
+      "parser_error": null
+    },
+    {
+      "url": "https://www.jra.go.jp/datafile/seiseki/report/2026/2026-5kyoto3.pdf",
+      "sha256": "aaf79bd97cf25f42e959312107d426146235b35f63e4b335072c72e083246fa7",
+      "byte_count": 688390,
+      "fetched_at": "2026-11-28T10:17:50.863990+00:00",
+      "venue": "kyoto",
+      "meeting": 5,
+      "day": 3,
+      "date": "2026-11-14",
+      "parsed_races": 12,
+      "parser_error": null
+    },
+    {
+      "url": "https://www.jra.go.jp/datafile/seiseki/report/2026/2026-3fukushima3.pdf",
+      "sha256": "5d751d62becd7e99ea94b274c5070974dd0d21e39c29f1b3f599a6396b74499b",
+      "byte_count": 709614,
+      "fetched_at": "2026-11-28T10:17:52.631379+00:00",
+      "venue": "fukushima",
+      "meeting": 3,
+      "day": 3,
+      "date": "2026-11-14",
+      "parsed_races": 12,
+      "parser_error": null
+    },
+    {
+      "url": "https://www.jra.go.jp/datafile/seiseki/report/2026/2026-5tokyo4.pdf",
+      "sha256": "2c01a15a8676bb1dd55abfb0480e32badd8a5b27714384a8f0be1b6057c1e1c8",
+      "byte_count": 683767,
+      "fetched_at": "2026-11-28T10:17:54.747035+00:00",
+      "venue": "tokyo",
+      "meeting": 5,
+      "day": 4,
+      "date": "2026-11-15",
+      "parsed_races": 12,
+      "parser_error": null
+    },
+    {
+      "url": "https://www.jra.go.jp/datafile/seiseki/report/2026/2026-5kyoto4.pdf",
+      "sha256": "3264bbed38a74ce56db57183fe2d1cc85dc0cfb2a6dc0f92b9ca9758cc402e36",
+      "byte_count": 715288,
+      "fetched_at": "2026-11-28T10:17:56.523612+00:00",
+      "venue": "kyoto",
+      "meeting": 5,
+      "day": 4,
+      "date": "2026-11-15",
+      "parsed_races": 12,
+      "parser_error": null
+    },
+    {
+      "url": "https://www.jra.go.jp/datafile/seiseki/report/2026/2026-3fukushima4.pdf",
+      "sha256": "eebec2839524f3905463208c6e7f3ee1b7fca5c241ccbd08858dc345216b3029",
+      "byte_count": 704334,
+      "fetched_at": "2026-11-28T10:17:58.494012+00:00",
+      "venue": "fukushima",
+      "meeting": 3,
+      "day": 4,
+      "date": "2026-11-15",
+      "parsed_races": 12,
+      "parser_error": null
+    },
+    {
+      "url": "https://www.jra.go.jp/datafile/seiseki/report/2026/2026-5kyoto5.pdf",
+      "sha256": "3f58bf9b7e404133a60d31d7cfcb1f14eb4c1d2b7d682fdde75d95b7a5eaae87",
+      "byte_count": 710075,
+      "fetched_at": "2026-11-28T10:18:00.456516+00:00",
+      "venue": "kyoto",
+      "meeting": 5,
+      "day": 5,
+      "date": "2026-11-21",
+      "parsed_races": 12,
+      "parser_error": null
+    },
+    {
+      "url": "https://www.jra.go.jp/datafile/seiseki/report/2026/2026-3fukushima5.pdf",
+      "sha256": "4b608f7992b8823472e9191cff5b5a8390087ac702ebaeeca19553ca3af46857",
+      "byte_count": 772536,
+      "fetched_at": "2026-11-28T10:18:02.752485+00:00",
+      "venue": "fukushima",
+      "meeting": 3,
+      "day": 5,
+      "date": "2026-11-21",
+      "parsed_races": 12,
+      "parser_error": null
+    },
+    {
+      "url": "https://www.jra.go.jp/datafile/seiseki/report/2026/2026-5tokyo5.pdf",
+      "sha256": "5d34871a68c37161054b6063bd80ec5670e4e5d94db6324188887d9650436d84",
+      "byte_count": 698802,
+      "fetched_at": "2026-11-28T10:18:04.922928+00:00",
+      "venue": "tokyo",
+      "meeting": 5,
+      "day": 5,
+      "date": "2026-11-22",
+      "parsed_races": 12,
+      "parser_error": null
+    },
+    {
+      "url": "https://www.jra.go.jp/datafile/seiseki/report/2026/2026-5kyoto6.pdf",
+      "sha256": "92923cd158e0a28dce51aaae0a934e33cc8ca69d0788150badf3bbfeee6aa477",
+      "byte_count": 706730,
+      "fetched_at": "2026-11-28T10:18:06.944964+00:00",
+      "venue": "kyoto",
+      "meeting": 5,
+      "day": 6,
+      "date": "2026-11-22",
+      "parsed_races": 12,
+      "parser_error": null
+    },
+    {
+      "url": "https://www.jra.go.jp/datafile/seiseki/report/2026/2026-5tokyo6.pdf",
+      "sha256": "1f9467a0a9b89a7df7b97494e5593817602dd93341caff15a856fc7470c48798",
+      "byte_count": 700368,
+      "fetched_at": "2026-11-28T10:18:08.877527+00:00",
+      "venue": "tokyo",
+      "meeting": 5,
+      "day": 6,
+      "date": "2026-11-23",
+      "parsed_races": 12,
+      "parser_error": null
+    },
+    {
+      "url": "https://www.jra.go.jp/datafile/seiseki/report/2026/2026-3fukushima6.pdf",
+      "sha256": "0ca7ecba51303a7a19ab7726e48d7b49206732d6d051165ddb37e969751bd354",
+      "byte_count": 479908,
+      "fetched_at": "2026-11-28T10:18:10.912344+00:00",
+      "venue": "fukushima",
+      "meeting": 3,
+      "day": 6,
+      "date": "2026-11-23",
+      "parsed_races": 12,
+      "parser_error": null
+    }
+  ]
+}

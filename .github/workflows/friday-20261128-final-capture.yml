@@ -1,7 +1,7 @@
 name: JRA Nov 28 independent official result and registration evidence
 on:
   pull_request:
-    types: [opened, synchronize]
+    types: [opened]
     paths:
       - 'scripts/friday_20261128_registry_capture.py'
       - '.github/workflows/friday-20261128-final-capture.yml'

@@ -1,0 +1,431 @@
+{
+  "source_db_sha256": "5d16777588420ac88bab5df21defb85d9346c2b918bb71859af06893752bcadd",
+  "source_db_library_id": "libfile_fc0322f2d7888191b87ca5e9f7b00629",
+  "basis": "Previously attested PDF glyph aliases, independently matched to three distinct existing official original-SHA archived race records; no fuzzy aliases.",
+  "aliases": [
+    {
+      "alias": "島克駿",
+      "canonical_name": "鮫島克駿",
+      "official_jockey_id": "jra-jockey:pw04kmk001157",
+      "prior_v12_supporting_races": 287,
+      "proofs": [
+        {
+          "race_id": "202301010412",
+          "horse_number": 10,
+          "raw_pdf_alias": "島克駿",
+          "official_name": "鮫島 克駿",
+          "official_jockey_id": "jra-jockey:pw04kmk001157",
+          "horse_id": "jra:2020103779",
+          "v12_source_sha256": "844831c92935d01aeb59f9330213cac6495e1aae6e265b5f7aa2596811bc8ec5",
+          "v12_source_url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1001202301041220230730%2F8A",
+          "v12_observed_at": "2026-10-19T10:31:32.114469+00:00",
+          "archive_source_sha256": "844831c92935d01aeb59f9330213cac6495e1aae6e265b5f7aa2596811bc8ec5",
+          "archive_source_url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1001202301041220230730/8A",
+          "archive_observed_at": "2026-11-10T08:09:14.225055+00:00",
+          "race_date": "2023-07-30"
+        },
+        {
+          "race_id": "202301010609",
+          "horse_number": 7,
+          "raw_pdf_alias": "島克駿",
+          "official_name": "鮫島 克駿",
+          "official_jockey_id": "jra-jockey:pw04kmk001157",
+          "horse_id": "jra:2020102873",
+          "v12_source_sha256": "a7a69cf3a27c59d90e0df46349463c6d1117f2f5c8d5b5547bd5012da97cbcd9",
+          "v12_source_url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1001202301060920230806%2FEC",
+          "v12_observed_at": "2026-10-19T10:31:33.285159+00:00",
+          "archive_source_sha256": "a7a69cf3a27c59d90e0df46349463c6d1117f2f5c8d5b5547bd5012da97cbcd9",
+          "archive_source_url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1001202301060920230806/EC",
+          "archive_observed_at": "2026-11-10T08:09:20.600612+00:00",
+          "race_date": "2023-08-06"
+        },
+        {
+          "race_id": "202301020304",
+          "horse_number": 5,
+          "raw_pdf_alias": "島克駿",
+          "official_name": "鮫島 克駿",
+          "official_jockey_id": "jra-jockey:pw04kmk001157",
+          "horse_id": "jra:2020106794",
+          "v12_source_sha256": "10fe3c41332dcc233035e6dfde83ba0fa22ec3ed1098c3d8ba1f7081791adad3",
+          "v12_source_url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1001202302030420230819%2FCC",
+          "v12_observed_at": "2026-10-19T10:31:06.575286+00:00",
+          "archive_source_sha256": "10fe3c41332dcc233035e6dfde83ba0fa22ec3ed1098c3d8ba1f7081791adad3",
+          "archive_source_url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1001202302030420230819/CC",
+          "archive_observed_at": "2026-11-10T08:10:17.766577+00:00",
+          "race_date": "2023-08-19"
+        }
+      ]
+    },
+    {
+      "alias": ".ルメール",
+      "canonical_name": "C.ルメール",
+      "official_jockey_id": "jra-jockey:pw04kmk005339",
+      "prior_v12_supporting_races": 10,
+      "proofs": [
+        {
+          "race_id": "202304030206",
+          "horse_number": 2,
+          "raw_pdf_alias": ".ルメール",
+          "official_name": "C.ルメール",
+          "official_jockey_id": "jra-jockey:pw04kmk005339",
+          "horse_id": "jra:2020103108",
+          "v12_source_sha256": "77b94195c806f1dcf65fc5de53b9f580d3910c6bc27ee30129f74d55f1809bbe",
+          "v12_source_url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1004202303020620230813%2F64",
+          "v12_observed_at": "2026-10-19T10:31:30.795972+00:00",
+          "archive_source_sha256": "77b94195c806f1dcf65fc5de53b9f580d3910c6bc27ee30129f74d55f1809bbe",
+          "archive_source_url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1004202303020620230813/64",
+          "archive_observed_at": "2026-11-10T08:10:02.987913+00:00",
+          "race_date": "2023-08-13"
+        },
+        {
+          "race_id": "202305030311",
+          "horse_number": 14,
+          "raw_pdf_alias": ".ルメール",
+          "official_name": "C.ルメール",
+          "official_jockey_id": "jra-jockey:pw04kmk005339",
+          "horse_id": "jra:2018101660",
+          "v12_source_sha256": "9211f517efa1a93127258672f21e0e6ea3ba47360378b42a1208c20867390564",
+          "v12_source_url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1005202303031120230610%2FBD",
+          "v12_observed_at": "2026-10-19T10:32:01.414579+00:00",
+          "archive_source_sha256": "9211f517efa1a93127258672f21e0e6ea3ba47360378b42a1208c20867390564",
+          "archive_source_url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1005202303031120230610%2FBD",
+          "archive_observed_at": "2026-11-10T09:22:14.147121+00:00",
+          "race_date": "2023-06-10"
+        },
+        {
+          "race_id": "202305030409",
+          "horse_number": 6,
+          "raw_pdf_alias": ".ルメール",
+          "official_name": "C.ルメール",
+          "official_jockey_id": "jra-jockey:pw04kmk005339",
+          "horse_id": "jra:2019104928",
+          "v12_source_sha256": "211a5eecb66780bf243191646908c51df299b19de90d97b91e0d56e6293077dc",
+          "v12_source_url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1005202303040920230611%2F43",
+          "v12_observed_at": "2026-10-19T10:31:53.402062+00:00",
+          "archive_source_sha256": "211a5eecb66780bf243191646908c51df299b19de90d97b91e0d56e6293077dc",
+          "archive_source_url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1005202303040920230611/43",
+          "archive_observed_at": "2026-11-10T09:24:44.449089+00:00",
+          "race_date": "2023-06-11"
+        }
+      ]
+    },
+    {
+      "alias": ".デムーロ",
+      "canonical_name": "M.デムーロ",
+      "official_jockey_id": "jra-jockey:pw04kmk005212",
+      "prior_v12_supporting_races": 5,
+      "proofs": [
+        {
+          "race_id": "202304030206",
+          "horse_number": 16,
+          "raw_pdf_alias": ".デムーロ",
+          "official_name": "M.デムーロ",
+          "official_jockey_id": "jra-jockey:pw04kmk005212",
+          "horse_id": "jra:2020101898",
+          "v12_source_sha256": "77b94195c806f1dcf65fc5de53b9f580d3910c6bc27ee30129f74d55f1809bbe",
+          "v12_source_url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1004202303020620230813%2F64",
+          "v12_observed_at": "2026-10-19T10:31:30.795972+00:00",
+          "archive_source_sha256": "77b94195c806f1dcf65fc5de53b9f580d3910c6bc27ee30129f74d55f1809bbe",
+          "archive_source_url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1004202303020620230813/64",
+          "archive_observed_at": "2026-11-10T08:10:02.987913+00:00",
+          "race_date": "2023-08-13"
+        },
+        {
+          "race_id": "202305030311",
+          "horse_number": 1,
+          "raw_pdf_alias": ".デムーロ",
+          "official_name": "M.デムーロ",
+          "official_jockey_id": "jra-jockey:pw04kmk005212",
+          "horse_id": "jra:2017104060",
+          "v12_source_sha256": "9211f517efa1a93127258672f21e0e6ea3ba47360378b42a1208c20867390564",
+          "v12_source_url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1005202303031120230610%2FBD",
+          "v12_observed_at": "2026-10-19T10:32:01.414579+00:00",
+          "archive_source_sha256": "9211f517efa1a93127258672f21e0e6ea3ba47360378b42a1208c20867390564",
+          "archive_source_url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1005202303031120230610%2FBD",
+          "archive_observed_at": "2026-11-10T09:22:14.147121+00:00",
+          "race_date": "2023-06-10"
+        },
+        {
+          "race_id": "202306010507",
+          "horse_number": 8,
+          "raw_pdf_alias": ".デムーロ",
+          "official_name": "M.デムーロ",
+          "official_jockey_id": "jra-jockey:pw04kmk005212",
+          "horse_id": "jra:2018101145",
+          "v12_source_sha256": "97c02932360ff8535a236082ec367a8eed5080c325317a7f373892e51629392b",
+          "v12_source_url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1006202301050720230114%2F04",
+          "v12_observed_at": "2026-10-19T10:31:27.558703+00:00",
+          "archive_source_sha256": "97c02932360ff8535a236082ec367a8eed5080c325317a7f373892e51629392b",
+          "archive_source_url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1006202301050720230114%2F04",
+          "archive_observed_at": "2026-11-11T02:12:23.423884+00:00",
+          "race_date": "2023-01-14"
+        }
+      ]
+    },
+    {
+      "alias": "島良太",
+      "canonical_name": "鮫島良太",
+      "official_jockey_id": "jra-jockey:pw04kmk001099",
+      "prior_v12_supporting_races": 31,
+      "proofs": [
+        {
+          "race_id": "202306010106",
+          "horse_number": 2,
+          "raw_pdf_alias": "島良太",
+          "official_name": "鮫島 良太",
+          "official_jockey_id": "jra-jockey:pw04kmk001099",
+          "horse_id": "jra:2020102873",
+          "v12_source_sha256": "1063fe2162f19540945cb3720b528c910bb3c0d0a1241e877c9f4174f1d42385",
+          "v12_source_url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1006202301010620230105%2FE6",
+          "v12_observed_at": "2026-10-19T04:56:36.803330+00:00",
+          "archive_source_sha256": "1063fe2162f19540945cb3720b528c910bb3c0d0a1241e877c9f4174f1d42385",
+          "archive_source_url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1006202301010620230105/E6",
+          "archive_observed_at": "2026-11-11T06:19:37.032602+00:00",
+          "race_date": "2023-01-05"
+        },
+        {
+          "race_id": "202307010201",
+          "horse_number": 10,
+          "raw_pdf_alias": "島良太",
+          "official_name": "鮫島 良太",
+          "official_jockey_id": "jra-jockey:pw04kmk001099",
+          "horse_id": "jra:2020106051",
+          "v12_source_sha256": "0cfa23448cff81c266727378abfa392b309021285e4482ae54e5390df9939b77",
+          "v12_source_url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1007202301020120230107%2F94",
+          "v12_observed_at": "2026-10-19T04:58:43.809991+00:00",
+          "archive_source_sha256": "0cfa23448cff81c266727378abfa392b309021285e4482ae54e5390df9939b77",
+          "archive_source_url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1007202301020120230107/94",
+          "archive_observed_at": "2026-11-11T06:20:17.479380+00:00",
+          "race_date": "2023-01-07"
+        },
+        {
+          "race_id": "202307020112",
+          "horse_number": 7,
+          "raw_pdf_alias": "島良太",
+          "official_name": "鮫島 良太",
+          "official_jockey_id": "jra-jockey:pw04kmk001099",
+          "horse_id": "jra:2019104764",
+          "v12_source_sha256": "6ea6a980757c2dea1160e722c21f1ac668ba2e14f5c3800681549b5c9e4c387a",
+          "v12_source_url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1007202302011220230311%2F3B",
+          "v12_observed_at": "2026-10-19T10:31:23.029101+00:00",
+          "archive_source_sha256": "6ea6a980757c2dea1160e722c21f1ac668ba2e14f5c3800681549b5c9e4c387a",
+          "archive_source_url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1007202302011220230311/3B",
+          "archive_observed_at": "2026-11-10T08:45:19.561228+00:00",
+          "race_date": "2023-03-11"
+        }
+      ]
+    },
+    {
+      "alias": "和田竜二タ",
+      "canonical_name": "和田竜二",
+      "official_jockey_id": "jra-jockey:pw04kmk001018",
+      "prior_v12_supporting_races": 3,
+      "proofs": [
+        {
+          "race_id": "202307010207",
+          "horse_number": 3,
+          "raw_pdf_alias": "和田竜二タ",
+          "official_name": "和田 竜二",
+          "official_jockey_id": "jra-jockey:pw04kmk001018",
+          "horse_id": "jra:2019104010",
+          "v12_source_sha256": "ebb1b75bef4075031c3e195f0371eb6c936659bdd8a95b15cdfd3349f5842b81",
+          "v12_source_url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1007202301020720230107%2FD2",
+          "v12_observed_at": "2026-10-19T04:59:17.521374+00:00",
+          "archive_source_sha256": "ebb1b75bef4075031c3e195f0371eb6c936659bdd8a95b15cdfd3349f5842b81",
+          "archive_source_url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1007202301020720230107/D2",
+          "archive_observed_at": "2026-11-11T06:20:31.292693+00:00",
+          "race_date": "2023-01-07"
+        },
+        {
+          "race_id": "202307010507",
+          "horse_number": 1,
+          "raw_pdf_alias": "和田竜二タ",
+          "official_name": "和田 竜二",
+          "official_jockey_id": "jra-jockey:pw04kmk001018",
+          "horse_id": "jra:2019101019",
+          "v12_source_sha256": "c8728c37037fa4fda3f34d120f34fc5469d879e0bb5b3b89ed3d0feac0444e6d",
+          "v12_source_url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1007202301050720230114%2F4E",
+          "v12_observed_at": "2026-10-19T10:31:57.827622+00:00",
+          "archive_source_sha256": "c8728c37037fa4fda3f34d120f34fc5469d879e0bb5b3b89ed3d0feac0444e6d",
+          "archive_source_url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1007202301050720230114/4E",
+          "archive_observed_at": "2026-11-11T02:12:53.188642+00:00",
+          "race_date": "2023-01-14"
+        },
+        {
+          "race_id": "202308020506",
+          "horse_number": 8,
+          "raw_pdf_alias": "和田竜二タ",
+          "official_name": "和田 竜二",
+          "official_jockey_id": "jra-jockey:pw04kmk001018",
+          "horse_id": "jra:2019104010",
+          "v12_source_sha256": "c43b35882e12a8e5297dab9c779d2bba67bc48757229ca47967a48ebf65d0dc9",
+          "v12_source_url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1008202302050620231015%2F6E",
+          "v12_observed_at": "2026-10-19T05:04:00.973519+00:00",
+          "archive_source_sha256": "c43b35882e12a8e5297dab9c779d2bba67bc48757229ca47967a48ebf65d0dc9",
+          "archive_source_url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1008202302050620231015/6E",
+          "archive_observed_at": "2026-11-10T08:59:05.658827+00:00",
+          "race_date": "2023-10-15"
+        }
+      ]
+    },
+    {
+      "alias": "武豊タ",
+      "canonical_name": "武豊",
+      "official_jockey_id": "jra-jockey:pw04kmk000666",
+      "prior_v12_supporting_races": 3,
+      "proofs": [
+        {
+          "race_id": "202308020412",
+          "horse_number": 10,
+          "raw_pdf_alias": "武豊タ",
+          "official_name": "武 豊",
+          "official_jockey_id": "jra-jockey:pw04kmk000666",
+          "horse_id": "jra:2018104332",
+          "v12_source_sha256": "30ea7bcd0e67ec82881e81dfd02c3da7ec0093ec1c17b7022e3b870ae0a46799",
+          "v12_source_url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1008202302041220231014%2FBC",
+          "v12_observed_at": "2026-10-19T05:04:09.589308+00:00",
+          "archive_source_sha256": "30ea7bcd0e67ec82881e81dfd02c3da7ec0093ec1c17b7022e3b870ae0a46799",
+          "archive_source_url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1008202302041220231014/BC",
+          "archive_observed_at": "2026-11-10T08:59:30.014840+00:00",
+          "race_date": "2023-10-14"
+        },
+        {
+          "race_id": "202309040712",
+          "horse_number": 3,
+          "raw_pdf_alias": "武豊タ",
+          "official_name": "武 豊",
+          "official_jockey_id": "jra-jockey:pw04kmk000666",
+          "horse_id": "jra:2018104332",
+          "v12_source_sha256": "c1252d37af8a834cabd888a6993c460c7c761549c3444b6985e960afebfa6931",
+          "v12_source_url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1009202304071220230924%2F56",
+          "v12_observed_at": "2026-10-19T10:32:17.598713+00:00",
+          "archive_source_sha256": "c1252d37af8a834cabd888a6993c460c7c761549c3444b6985e960afebfa6931",
+          "archive_source_url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1009202304071220230924%2F56",
+          "archive_observed_at": "2026-11-10T08:51:16.917662+00:00",
+          "race_date": "2023-09-24"
+        },
+        {
+          "race_id": "202408020309",
+          "horse_number": 14,
+          "raw_pdf_alias": "武豊タ",
+          "official_name": "武 豊",
+          "official_jockey_id": "jra-jockey:pw04kmk000666",
+          "horse_id": "jra:2018104332",
+          "v12_source_sha256": "ec9c543195a348823ec6b69b6354f6b29ba8d1d3864aee571280dd9b0332b655",
+          "v12_source_url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1008202402030920240203%2FB8",
+          "v12_observed_at": "2026-10-19T10:32:16.631933+00:00",
+          "archive_source_sha256": "ec9c543195a348823ec6b69b6354f6b29ba8d1d3864aee571280dd9b0332b655",
+          "archive_source_url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1008202402030920240203/B8",
+          "archive_observed_at": "2026-11-10T08:14:55.557339+00:00",
+          "race_date": "2024-02-03"
+        }
+      ]
+    },
+    {
+      "alias": "小野寺祐太タ",
+      "canonical_name": "小野寺祐太",
+      "official_jockey_id": "jra-jockey:pw04kmk001123",
+      "prior_v12_supporting_races": 4,
+      "proofs": [
+        {
+          "race_id": "202408031204",
+          "horse_number": 2,
+          "raw_pdf_alias": "小野寺祐太タ",
+          "official_name": "小野寺 祐太",
+          "official_jockey_id": "jra-jockey:pw04kmk001123",
+          "horse_id": "jra:2019104010",
+          "v12_source_sha256": "090ab22e1b3d653c790836ef873797cfa60fb9a1241762fbcc22353ef6cf8b33",
+          "v12_source_url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1008202403120420240526%2F59",
+          "v12_observed_at": "2026-10-19T10:32:42.638217+00:00",
+          "archive_source_sha256": "090ab22e1b3d653c790836ef873797cfa60fb9a1241762fbcc22353ef6cf8b33",
+          "archive_source_url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1008202403120420240526/59",
+          "archive_observed_at": "2026-11-10T09:29:30.276819+00:00",
+          "race_date": "2024-05-26"
+        },
+        {
+          "race_id": "202410010804",
+          "horse_number": 2,
+          "raw_pdf_alias": "小野寺祐太タ",
+          "official_name": "小野寺 祐太",
+          "official_jockey_id": "jra-jockey:pw04kmk001123",
+          "horse_id": "jra:2019104010",
+          "v12_source_sha256": "613139278e536fef8e6b11cf28e3c1f9879f64d545475a7fb7887ce8ec3f8d4d",
+          "v12_source_url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1010202401080420240204%2FD3",
+          "v12_observed_at": "2026-10-19T10:31:49.370419+00:00",
+          "archive_source_sha256": "613139278e536fef8e6b11cf28e3c1f9879f64d545475a7fb7887ce8ec3f8d4d",
+          "archive_source_url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1010202401080420240204/D3",
+          "archive_observed_at": "2026-11-10T08:14:16.175636+00:00",
+          "race_date": "2024-02-04"
+        },
+        {
+          "race_id": "202507030201",
+          "horse_number": 14,
+          "raw_pdf_alias": "小野寺祐太タ",
+          "official_name": "小野寺 祐太",
+          "official_jockey_id": "jra-jockey:pw04kmk001123",
+          "horse_id": "jra:2019104010",
+          "v12_source_sha256": "bc8764d6c62906953ba929e136068fe8962fd5ace6aa742bb970d24ea9f74180",
+          "v12_source_url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1007202503020120250727%2F9A",
+          "v12_observed_at": "2026-10-19T05:25:54.821866+00:00",
+          "archive_source_sha256": "bc8764d6c62906953ba929e136068fe8962fd5ace6aa742bb970d24ea9f74180",
+          "archive_source_url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1007202503020120250727/9A",
+          "archive_observed_at": "2026-11-10T08:21:51.319795+00:00",
+          "race_date": "2025-07-27"
+        }
+      ]
+    },
+    {
+      "alias": "幸英明ロ",
+      "canonical_name": "幸英明",
+      "official_jockey_id": "jra-jockey:pw04kmk000732",
+      "prior_v12_supporting_races": 3,
+      "proofs": [
+        {
+          "race_id": "202408050302",
+          "horse_number": 8,
+          "raw_pdf_alias": "幸英明ロ",
+          "official_name": "幸 英明",
+          "official_jockey_id": "jra-jockey:pw04kmk000732",
+          "horse_id": "jra:2022101511",
+          "v12_source_sha256": "f7ab7eb690f852c9b43d5d29ef98f2d7a180e0ba09157f4a0592965f46825549",
+          "v12_source_url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1008202405030220241012%2F17",
+          "v12_observed_at": "2026-10-19T05:04:02.774048+00:00",
+          "archive_source_sha256": "f7ab7eb690f852c9b43d5d29ef98f2d7a180e0ba09157f4a0592965f46825549",
+          "archive_source_url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1008202405030220241012/17",
+          "archive_observed_at": "2026-11-11T06:20:52.352073+00:00",
+          "race_date": "2024-10-12"
+        },
+        {
+          "race_id": "202408050412",
+          "horse_number": 10,
+          "raw_pdf_alias": "幸英明ロ",
+          "official_name": "幸 英明",
+          "official_jockey_id": "jra-jockey:pw04kmk000732",
+          "horse_id": "jra:2019105678",
+          "v12_source_sha256": "b3914269476c1dbe665aefbe21ab6325850f80785002d80cde6e210e448e6d6b",
+          "v12_source_url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1008202405041220241013%2F99",
+          "v12_observed_at": "2026-10-19T05:03:20.436049+00:00",
+          "archive_source_sha256": "b3914269476c1dbe665aefbe21ab6325850f80785002d80cde6e210e448e6d6b",
+          "archive_source_url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1008202405041220241013/99",
+          "archive_observed_at": "2026-11-11T06:23:28.321401+00:00",
+          "race_date": "2024-10-13"
+        },
+        {
+          "race_id": "202508021201",
+          "horse_number": 6,
+          "raw_pdf_alias": "幸英明ロ",
+          "official_name": "幸 英明",
+          "official_jockey_id": "jra-jockey:pw04kmk000732",
+          "horse_id": "jra:2022107279",
+          "v12_source_sha256": "3f6f57daca75b0ee93a9976c07e04f0c16a1cdb823ef9f745ac582ea9fc8c6f5",
+          "v12_source_url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1008202502120120250601%2F26",
+          "v12_observed_at": "2026-10-19T04:56:34.354959+00:00",
+          "archive_source_sha256": "3f6f57daca75b0ee93a9976c07e04f0c16a1cdb823ef9f745ac582ea9fc8c6f5",
+          "archive_source_url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1008202502120120250601/26",
+          "archive_observed_at": "2026-11-11T06:17:04.167414+00:00",
+          "race_date": "2025-06-01"
+        }
+      ]
+    }
+  ]
+}

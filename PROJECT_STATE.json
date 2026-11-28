@@ -2064,5 +2064,16 @@
     "independent_2026_metrics_not_v50_paired": true,
     "use_v50_for_future_forecasts": false,
     "practical_next_calibration": "2025 cross-fit ECE/NLL/Brier; 2026 frozen audit only; new coefficient training needs additional dated evidence"
+  },
+  "observed_history_sql": {
+    "scope": "separate operational historical-results database; do not substitute for frozen forecast v12",
+    "branch": "data/friday-three-year-history",
+    "snapshot": "snapshots/archived_official_history.sqlite",
+    "status": "snapshots/archived_official_history.status",
+    "sql_backup": "snapshots/archived_official_history.dump.sql.gz",
+    "resolve_rule": "Use current branch status and verified SHA; never re-publish older snapshot without reconciliation.",
+    "reconciliation_report": "operations/friday_historical_report/JRA_2026_FINAL_RECONCILIATION_20261128.md",
+    "original_pdf_capture_run": 46140476989,
+    "registry_capture_run": 46140691740
   }
 }

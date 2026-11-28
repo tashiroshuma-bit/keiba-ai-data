@@ -1,0 +1,29 @@
+name: JRA 2026 official annual PDF catch-up candidate
+on:
+  pull_request:
+    paths:
+      - 'scripts/friday_20261128_pdf_stage.py'
+      - '.github/workflows/friday-20261128-pdf-capture.yml'
+permissions:
+  contents: read
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install existing official PDF parser requirements
+        run: pip install pdfplumber pypdf beautifulsoup4 requests
+      - name: Capture only the specified 30 venue-days from the official annual PDF index
+        run: python scripts/friday_20261128_pdf_stage.py evidence /tmp/official-pdf
+      - name: Save exact derived factual observations and manifest (no original PDF redistribution)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: friday-20261128-official-pdf-candidate
+          path: evidence/
+          retention-days: 30
+          if-no-files-found: error

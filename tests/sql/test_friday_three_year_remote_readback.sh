@@ -31,7 +31,7 @@ for db in "$tmp/remote.sqlite" "$tmp/rebuilt.sqlite"; do
  [[ "$(sqlite3 -readonly "$db" 'SELECT COUNT(*) FROM archive_races;')" == 13095 ]] || exit 2
  [[ "$(sqlite3 -readonly "$db" 'SELECT COUNT(*) FROM archive_runners;')" == 180418 ]] || exit 2
  [[ "$(sqlite3 -readonly "$db" "SELECT COUNT(*) FROM archive_runners a JOIN archive_races r USING (race_id) WHERE r.year BETWEEN 2023 AND 2025;")" == 142737 ]] || exit 2
- [[ "$(sqlite3 -readonly "$db" 'SELECT COUNT(*) FROM archive_cancelled_scheduled_races;')" == 3 ]] || exit 2
+ [[ "$(sqlite3 -readonly "$db" 'SELECT COUNT(*) FROM archive_cancelled_scheduled_races WHERE year BETWEEN 2023 AND 2025;')" == 3 ]] || exit 2
  [[ "$(sqlite3 -readonly "$db" "SELECT COUNT(*) FROM archive_races WHERE metadata_verified=1 AND year BETWEEN 2023 AND 2025;")" == 9991 ]] || exit 2
  [[ "$(sqlite3 -readonly "$db" 'SELECT COUNT(*) FROM v_archive_observed_starts;')" == 174411 ]] || exit 2
  [[ "$(sqlite3 -readonly "$db" "SELECT COUNT(*) FROM v_archive_observed_starts WHERE jockey_id LIKE 'jra-jockey:pw04kmk%';")" == 169592 ]] || exit 2

@@ -1,6 +1,7 @@
 name: JRA 2026 official annual PDF catch-up candidate
 on:
   pull_request:
+    types: [opened]
     paths:
       - 'scripts/friday_20261128_pdf_stage.py'
       - '.github/workflows/friday-20261128-pdf-capture.yml'

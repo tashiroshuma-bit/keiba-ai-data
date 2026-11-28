@@ -1,0 +1,61 @@
+name: Validate and persist JRA Nov 28 pending result facts
+on:
+  pull_request:
+    paths:
+      - 'scripts/friday_apply_20261128_evidence.mjs'
+      - 'scripts/friday_persist_catchup_20261128.sh'
+      - 'operations/data_updates/catchup_secondary_20261128.json'
+      - '.github/workflows/friday-20261128-persist.yml'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/friday-20261128-persist.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Fetch immutable previously captured official PDF observations and current canonical snapshot
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/catchup-evidence
+          gh run download 46134428961 --repo "$GITHUB_REPOSITORY" --name friday-20261128-official-pdf-candidate --dir /tmp/catchup-evidence
+          git fetch --no-tags origin refs/heads/data/friday-three-year-history
+          git show FETCH_HEAD:snapshots/archived_official_history.sqlite > /tmp/catchup-evidence/candidate.sqlite
+          node scripts/friday_apply_20261128_evidence.mjs /tmp/catchup-evidence/candidate.sqlite /tmp/catchup-evidence/staging.json /tmp/catchup-evidence/summary.json operations/data_updates/catchup_secondary_20261128.json operations/data_updates/jra_official_20261108_all_runner_history_v2.sqlite /tmp/catchup-evidence/audit.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: validated-nov28-catchup-candidate
+          path: |
+            /tmp/catchup-evidence/candidate.sqlite
+            /tmp/catchup-evidence/audit.json
+            /tmp/catchup-evidence/summary.json
+          retention-days: 30
+  publish:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: validate
+    permissions:
+      contents: write
+      actions: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: validated-nov28-catchup-candidate
+          path: /tmp/catchup-candidate
+      - name: Install SQLite CLI
+        run: |
+          if ! command -v sqlite3 >/dev/null; then sudo apt-get update && sudo apt-get install -y sqlite3; fi
+      - name: Publish append-only pending facts and cancellations, then verify exact remote DB and SQL backup
+        run: bash scripts/friday_persist_catchup_20261128.sh /tmp/catchup-candidate/candidate.sqlite /tmp/catchup-candidate/audit.json /tmp/catchup-candidate/summary.json

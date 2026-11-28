@@ -1,0 +1,29 @@
+[
+  {
+    "url": "https://www.jra.go.jp/keiba/5dai/pdf/2027-01.pdf",
+    "sha256": "ca7bc1ae03f5d1d993bee27eae7c097b0491f67e7200d5cc0484c7de62443f4b",
+    "byte_count": 1254297,
+    "observed_at": "2026-11-28T11:36:56.005127+00:00",
+    "parsed_rows": 2171,
+    "text_sha256": "7ecf0ae51828ebc2667b979785f2948681f5bf7207044975a51c533d3e7c6479",
+    "method": "PDFPLUMBER_EXACT_REGISTRATION_NUMBER_NAME_SEX; ADOBE_JAPAN1_CID9872_9881_DIGITS"
+  },
+  {
+    "url": "https://www.jra.go.jp/keiba/5dai/pdf/2026-01.pdf",
+    "sha256": "acede813ab4e980e27fe2d51099ecc0cb54e1bc198295f32f8599211b4a841ef",
+    "byte_count": 1376691,
+    "observed_at": "2026-11-28T11:37:06.793708+00:00",
+    "parsed_rows": 584,
+    "text_sha256": "dd76c26099874b012e0b5859c4e9fca61f54163518c863f874582fe06130eb17",
+    "method": "PDFPLUMBER_EXACT_REGISTRATION_NUMBER_NAME_SEX; ADOBE_JAPAN1_CID9872_9881_DIGITS"
+  },
+  {
+    "url": "https://www.jra.go.jp/keiba/5dai/pdf/2025-01.pdf",
+    "sha256": "64a90547d4689abd4bf750b695e8fc088cba723be30d79dce5189af9fffac780",
+    "byte_count": 1367728,
+    "observed_at": "2026-11-28T11:37:17.032057+00:00",
+    "parsed_rows": 720,
+    "text_sha256": "39bb5e3d75e7b38b2797b7d2f21409d6eead826a06bcaad13847e4a01bf85e59",
+    "method": "PDFPLUMBER_EXACT_REGISTRATION_NUMBER_NAME_SEX; ADOBE_JAPAN1_CID9872_9881_DIGITS"
+  }
+]

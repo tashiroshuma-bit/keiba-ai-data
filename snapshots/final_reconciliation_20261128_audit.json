@@ -1,0 +1,6726 @@
+{
+  "baseline_sha256": "809ee661ac96c23a97dfe9eec0c937a25c61588ce5e6f5f400c2decf9f4ccb53",
+  "cutoff": "2026-11-28",
+  "before": {
+    "races": 13095,
+    "runners": 180418,
+    "flat_starts": 174411,
+    "jockey_starts": 169592
+  },
+  "after": {
+    "races": 13301,
+    "runners": 183256,
+    "flat_starts": 177236,
+    "jockey_starts": 172375
+  },
+  "independent_annual_pdf_capture_run": 46140476989,
+  "registry_original_capture_run": 46140691740,
+  "original_pdf_documents_reverified": 28,
+  "registry_audit": [
+    {
+      "url": "https://www.jra.go.jp/keiba/5dai/pdf/2027-01.pdf",
+      "sha256": "ca7bc1ae03f5d1d993bee27eae7c097b0491f67e7200d5cc0484c7de62443f4b",
+      "parsed_rows": 2171,
+      "known_identity_agreements": 967,
+      "known_identity_conflicts": 0,
+      "accepted": true
+    },
+    {
+      "url": "https://www.jra.go.jp/keiba/5dai/pdf/2026-01.pdf",
+      "sha256": "acede813ab4e980e27fe2d51099ecc0cb54e1bc198295f32f8599211b4a841ef",
+      "parsed_rows": 584,
+      "known_identity_agreements": 572,
+      "known_identity_conflicts": 0,
+      "accepted": true
+    },
+    {
+      "url": "https://www.jra.go.jp/keiba/5dai/pdf/2025-01.pdf",
+      "sha256": "64a90547d4689abd4bf750b695e8fc088cba723be30d79dce5189af9fffac780",
+      "parsed_rows": 720,
+      "known_identity_agreements": 702,
+      "known_identity_conflicts": 0,
+      "accepted": true
+    }
+  ],
+  "promoted_races": 206,
+  "promoted_runner_records": 2838,
+  "promoted_actual_flat_starts": 2825,
+  "promoted_verified_jockey_starts": 2783,
+  "promoted_missing_jockey_starts": 42,
+  "fully_verified_jockey_races": 170,
+  "official_registration_id_rows": 36,
+  "attested_alias_rows": 57,
+  "pending_races": 154,
+  "pending_records": 2117,
+  "certified_latest_race_date": "2026-11-23",
+  "status": "PARTIAL_FINAL_CERTIFICATION_COMPLETED_NO_UNPROVEN_IDS_MODEL_UNCHANGED",
+  "accepted_race_ids": [
+    "202604040302",
+    "202604040304",
+    "202604040306",
+    "202604040307",
+    "202604040308",
+    "202604040309",
+    "202604040310",
+    "202604040311",
+    "202604040312",
+    "202605040801",
+    "202605040802",
+    "202605040803",
+    "202605040807",
+    "202605040808",
+    "202605040809",
+    "202605040810",
+    "202605040812",
+    "202608040801",
+    "202608040802",
+    "202608040806",
+    "202608040807",
+    "202608040808",
+    "202608040809",
+    "202608040810",
+    "202608040811",
+    "202608040812",
+    "202604040401",
+    "202604040404",
+    "202604040406",
+    "202604040407",
+    "202604040408",
+    "202604040409",
+    "202604040410",
+    "202605040901",
+    "202605040902",
+    "202605040903",
+    "202605040907",
+    "202605040908",
+    "202605040909",
+    "202605040910",
+    "202608040902",
+    "202608040903",
+    "202608040906",
+    "202608040907",
+    "202608040908",
+    "202608040909",
+    "202608040910",
+    "202608040911",
+    "202608040912",
+    "202605041002",
+    "202605041003",
+    "202605041006",
+    "202605041007",
+    "202605041008",
+    "202605041009",
+    "202605041010",
+    "202605041011",
+    "202605041012",
+    "202608041001",
+    "202608041003",
+    "202608041007",
+    "202608041008",
+    "202608041009",
+    "202608041010",
+    "202608041011",
+    "202608041012",
+    "202605041103",
+    "202605041106",
+    "202605041107",
+    "202605041108",
+    "202605041109",
+    "202605041110",
+    "202605041111",
+    "202605041112",
+    "202608041103",
+    "202608041107",
+    "202608041108",
+    "202608041109",
+    "202608041110",
+    "202608041111",
+    "202608041112",
+    "202603030102",
+    "202603030103",
+    "202603030104",
+    "202603030106",
+    "202603030107",
+    "202603030109",
+    "202603030110",
+    "202603030111",
+    "202603030112",
+    "202605050103",
+    "202605050104",
+    "202605050108",
+    "202605050110",
+    "202605050111",
+    "202605050112",
+    "202608050101",
+    "202608050104",
+    "202608050107",
+    "202608050109",
+    "202608050110",
+    "202608050112",
+    "202603030202",
+    "202603030203",
+    "202603030207",
+    "202603030208",
+    "202603030210",
+    "202603030212",
+    "202605050203",
+    "202605050206",
+    "202605050207",
+    "202605050208",
+    "202605050210",
+    "202605050211",
+    "202605050212",
+    "202608050201",
+    "202608050204",
+    "202608050207",
+    "202608050209",
+    "202608050210",
+    "202608050211",
+    "202608050212",
+    "202603030304",
+    "202603030306",
+    "202603030307",
+    "202603030308",
+    "202603030309",
+    "202603030310",
+    "202603030311",
+    "202603030312",
+    "202605050301",
+    "202605050304",
+    "202605050307",
+    "202605050309",
+    "202605050310",
+    "202605050311",
+    "202605050312",
+    "202608050307",
+    "202608050308",
+    "202608050309",
+    "202608050310",
+    "202608050311",
+    "202608050312",
+    "202603030403",
+    "202603030407",
+    "202603030408",
+    "202603030409",
+    "202603030410",
+    "202603030411",
+    "202603030412",
+    "202605050407",
+    "202605050408",
+    "202605050409",
+    "202605050410",
+    "202605050411",
+    "202605050412",
+    "202608050403",
+    "202608050406",
+    "202608050407",
+    "202608050408",
+    "202608050409",
+    "202608050410",
+    "202608050411",
+    "202608050412",
+    "202603030502",
+    "202603030506",
+    "202603030508",
+    "202603030509",
+    "202603030510",
+    "202603030511",
+    "202603030512",
+    "202608050503",
+    "202608050504",
+    "202608050507",
+    "202608050508",
+    "202608050509",
+    "202608050510",
+    "202608050511",
+    "202605050505",
+    "202605050507",
+    "202605050508",
+    "202605050509",
+    "202605050510",
+    "202605050511",
+    "202608050603",
+    "202608050606",
+    "202608050607",
+    "202608050608",
+    "202608050609",
+    "202608050610",
+    "202608050612",
+    "202603030601",
+    "202603030602",
+    "202603030603",
+    "202603030607",
+    "202603030608",
+    "202603030609",
+    "202603030610",
+    "202603030611",
+    "202603030612",
+    "202605050607",
+    "202605050608",
+    "202605050609",
+    "202605050610",
+    "202605050611",
+    "202605050612"
+  ],
+  "decisions": [
+    {
+      "race_id": "202604040301",
+      "date": "2026-10-24",
+      "runners": 12,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 11,
+          "horse_name": "コウユーキミガイテ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "186ab5efbbcb342798607731f084c9177aa9a805b5cd5f9ce5271ca54165a264",
+      "eligible": false
+    },
+    {
+      "race_id": "202604040302",
+      "date": "2026-10-24",
+      "runners": 18,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "186ab5efbbcb342798607731f084c9177aa9a805b5cd5f9ce5271ca54165a264",
+      "eligible": true
+    },
+    {
+      "race_id": "202604040303",
+      "date": "2026-10-24",
+      "runners": 14,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 14,
+          "horse_name": "イチザサンダー",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "186ab5efbbcb342798607731f084c9177aa9a805b5cd5f9ce5271ca54165a264",
+      "eligible": false
+    },
+    {
+      "race_id": "202604040304",
+      "date": "2026-10-24",
+      "runners": 13,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "186ab5efbbcb342798607731f084c9177aa9a805b5cd5f9ce5271ca54165a264",
+      "eligible": true
+    },
+    {
+      "race_id": "202604040305",
+      "date": "2026-10-24",
+      "runners": 14,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 11,
+          "horse_name": "コスモディプロマ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "186ab5efbbcb342798607731f084c9177aa9a805b5cd5f9ce5271ca54165a264",
+      "eligible": false
+    },
+    {
+      "race_id": "202604040306",
+      "date": "2026-10-24",
+      "runners": 12,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "186ab5efbbcb342798607731f084c9177aa9a805b5cd5f9ce5271ca54165a264",
+      "eligible": true
+    },
+    {
+      "race_id": "202604040307",
+      "date": "2026-10-24",
+      "runners": 12,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "186ab5efbbcb342798607731f084c9177aa9a805b5cd5f9ce5271ca54165a264",
+      "eligible": true
+    },
+    {
+      "race_id": "202604040308",
+      "date": "2026-10-24",
+      "runners": 10,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "186ab5efbbcb342798607731f084c9177aa9a805b5cd5f9ce5271ca54165a264",
+      "eligible": true
+    },
+    {
+      "race_id": "202604040309",
+      "date": "2026-10-24",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "186ab5efbbcb342798607731f084c9177aa9a805b5cd5f9ce5271ca54165a264",
+      "eligible": true
+    },
+    {
+      "race_id": "202604040310",
+      "date": "2026-10-24",
+      "runners": 15,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "186ab5efbbcb342798607731f084c9177aa9a805b5cd5f9ce5271ca54165a264",
+      "eligible": true
+    },
+    {
+      "race_id": "202604040311",
+      "date": "2026-10-24",
+      "runners": 12,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "186ab5efbbcb342798607731f084c9177aa9a805b5cd5f9ce5271ca54165a264",
+      "eligible": true
+    },
+    {
+      "race_id": "202604040312",
+      "date": "2026-10-24",
+      "runners": 18,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "186ab5efbbcb342798607731f084c9177aa9a805b5cd5f9ce5271ca54165a264",
+      "eligible": true
+    },
+    {
+      "race_id": "202605040801",
+      "date": "2026-10-24",
+      "runners": 14,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 9,
+          "jockey_name": "原田和真7"
+        }
+      ],
+      "official_result_sha256": "6c1cb0f1e38e9be3a0488e474f007bf15a3db5b9819870a6de3fb1744624f783",
+      "eligible": true
+    },
+    {
+      "race_id": "202605040802",
+      "date": "2026-10-24",
+      "runners": 7,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "6c1cb0f1e38e9be3a0488e474f007bf15a3db5b9819870a6de3fb1744624f783",
+      "eligible": true
+    },
+    {
+      "race_id": "202605040803",
+      "date": "2026-10-24",
+      "runners": 10,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "6c1cb0f1e38e9be3a0488e474f007bf15a3db5b9819870a6de3fb1744624f783",
+      "eligible": true
+    },
+    {
+      "race_id": "202605040804",
+      "date": "2026-10-24",
+      "runners": 16,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 3,
+          "horse_name": "トラストユウゼン",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 4,
+          "horse_name": "サターンテソーロ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 6,
+          "horse_name": "ヤマタケゲジオー",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 8,
+          "horse_name": "ファナウ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 9,
+          "horse_name": "ウェディングアイル",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 11,
+          "horse_name": "コスモスピログラフ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 14,
+          "horse_name": "トーアテンレイ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 15,
+          "horse_name": "ナックドリーム",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 16,
+          "horse_name": "サマーバドブリッジ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "6c1cb0f1e38e9be3a0488e474f007bf15a3db5b9819870a6de3fb1744624f783",
+      "eligible": false
+    },
+    {
+      "race_id": "202605040805",
+      "date": "2026-10-24",
+      "runners": 18,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 3,
+          "horse_name": "スミダコンジャク",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 7,
+          "horse_name": "ウォークレイズ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 11,
+          "horse_name": "プラティナライヴァ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 13,
+          "horse_name": "デスタンドレ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 16,
+          "horse_name": "マハルキタ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "6c1cb0f1e38e9be3a0488e474f007bf15a3db5b9819870a6de3fb1744624f783",
+      "eligible": false
+    },
+    {
+      "race_id": "202605040806",
+      "date": "2026-10-24",
+      "runners": 16,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 1,
+          "horse_name": "ナムラクリスティ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 4,
+          "horse_name": "ハヤブサナイン",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 5,
+          "horse_name": "ポッドスカイ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 6,
+          "horse_name": "キーチパティーナ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 9,
+          "horse_name": "コスモツクヨミ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 11,
+          "horse_name": "アメリカンフレンズ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 14,
+          "horse_name": "トラストヨシノブ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 15,
+          "horse_name": "ソウルミュージック",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 16,
+          "horse_name": "ゲンバウマ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "6c1cb0f1e38e9be3a0488e474f007bf15a3db5b9819870a6de3fb1744624f783",
+      "eligible": false
+    },
+    {
+      "race_id": "202605040807",
+      "date": "2026-10-24",
+      "runners": 12,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 2,
+          "jockey_name": "山本政聡"
+        }
+      ],
+      "official_result_sha256": "6c1cb0f1e38e9be3a0488e474f007bf15a3db5b9819870a6de3fb1744624f783",
+      "eligible": true
+    },
+    {
+      "race_id": "202605040808",
+      "date": "2026-10-24",
+      "runners": 13,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "6c1cb0f1e38e9be3a0488e474f007bf15a3db5b9819870a6de3fb1744624f783",
+      "eligible": true
+    },
+    {
+      "race_id": "202605040809",
+      "date": "2026-10-24",
+      "runners": 13,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "6c1cb0f1e38e9be3a0488e474f007bf15a3db5b9819870a6de3fb1744624f783",
+      "eligible": true
+    },
+    {
+      "race_id": "202605040810",
+      "date": "2026-10-24",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "6c1cb0f1e38e9be3a0488e474f007bf15a3db5b9819870a6de3fb1744624f783",
+      "eligible": true
+    },
+    {
+      "race_id": "202605040811",
+      "date": "2026-10-24",
+      "runners": 13,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 8,
+          "horse_name": "ベストプラージュ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 8,
+          "jockey_name": "山本政聡"
+        }
+      ],
+      "official_result_sha256": "6c1cb0f1e38e9be3a0488e474f007bf15a3db5b9819870a6de3fb1744624f783",
+      "eligible": false
+    },
+    {
+      "race_id": "202605040812",
+      "date": "2026-10-24",
+      "runners": 11,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 6,
+          "jockey_name": "山本政聡"
+        }
+      ],
+      "official_result_sha256": "6c1cb0f1e38e9be3a0488e474f007bf15a3db5b9819870a6de3fb1744624f783",
+      "eligible": true
+    },
+    {
+      "race_id": "202608040801",
+      "date": "2026-10-24",
+      "runners": 11,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 10,
+          "jockey_name": "石川倭"
+        }
+      ],
+      "official_result_sha256": "00c5780e854b88a3e9a849fe481dd209ec818e2758292c8142a4f7a3a9c091d8",
+      "eligible": true
+    },
+    {
+      "race_id": "202608040802",
+      "date": "2026-10-24",
+      "runners": 10,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 7,
+          "jockey_name": "石川倭"
+        }
+      ],
+      "official_result_sha256": "00c5780e854b88a3e9a849fe481dd209ec818e2758292c8142a4f7a3a9c091d8",
+      "eligible": true
+    },
+    {
+      "race_id": "202608040803",
+      "date": "2026-10-24",
+      "runners": 16,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 1,
+          "horse_name": "ケーリュケイオン",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 3,
+          "horse_name": "ジューンジャムズ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 4,
+          "horse_name": "ヤマカツファイア",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 5,
+          "horse_name": "アメリカンヴェガ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 7,
+          "horse_name": "ヴァンダローム",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 10,
+          "horse_name": "ノーブルセプター",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 11,
+          "horse_name": "バンペイユ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 15,
+          "horse_name": "サンフォルティス",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "00c5780e854b88a3e9a849fe481dd209ec818e2758292c8142a4f7a3a9c091d8",
+      "eligible": false
+    },
+    {
+      "race_id": "202608040804",
+      "date": "2026-10-24",
+      "runners": 10,
+      "reasons": [
+        "OBSTACLE_OR_UNVERIFIED_SURFACE",
+        "PDF_FIELD_OR_RESULT_REVIEW",
+        "REPARSE_RACE_MISMATCH",
+        "RACE_METADATA_UNVERIFIED",
+        "ROSTER_OR_START_STATUS_UNVERIFIED",
+        "FINISH_ORDER_UNVERIFIED"
+      ],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "00c5780e854b88a3e9a849fe481dd209ec818e2758292c8142a4f7a3a9c091d8",
+      "eligible": false
+    },
+    {
+      "race_id": "202608040805",
+      "date": "2026-10-24",
+      "runners": 13,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 8,
+          "horse_name": "ダブルインバース",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 10,
+          "horse_name": "ルナヴェリタス",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 11,
+          "horse_name": "ディスクレタメンテ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "00c5780e854b88a3e9a849fe481dd209ec818e2758292c8142a4f7a3a9c091d8",
+      "eligible": false
+    },
+    {
+      "race_id": "202608040806",
+      "date": "2026-10-24",
+      "runners": 12,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 5,
+          "jockey_name": "石川倭"
+        }
+      ],
+      "official_result_sha256": "00c5780e854b88a3e9a849fe481dd209ec818e2758292c8142a4f7a3a9c091d8",
+      "eligible": true
+    },
+    {
+      "race_id": "202608040807",
+      "date": "2026-10-24",
+      "runners": 11,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "00c5780e854b88a3e9a849fe481dd209ec818e2758292c8142a4f7a3a9c091d8",
+      "eligible": true
+    },
+    {
+      "race_id": "202608040808",
+      "date": "2026-10-24",
+      "runners": 8,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 8,
+          "jockey_name": "石川倭"
+        }
+      ],
+      "official_result_sha256": "00c5780e854b88a3e9a849fe481dd209ec818e2758292c8142a4f7a3a9c091d8",
+      "eligible": true
+    },
+    {
+      "race_id": "202608040809",
+      "date": "2026-10-24",
+      "runners": 9,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "00c5780e854b88a3e9a849fe481dd209ec818e2758292c8142a4f7a3a9c091d8",
+      "eligible": true
+    },
+    {
+      "race_id": "202608040810",
+      "date": "2026-10-24",
+      "runners": 15,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 7,
+          "jockey_name": "石川倭"
+        }
+      ],
+      "official_result_sha256": "00c5780e854b88a3e9a849fe481dd209ec818e2758292c8142a4f7a3a9c091d8",
+      "eligible": true
+    },
+    {
+      "race_id": "202608040811",
+      "date": "2026-10-24",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "00c5780e854b88a3e9a849fe481dd209ec818e2758292c8142a4f7a3a9c091d8",
+      "eligible": true
+    },
+    {
+      "race_id": "202608040812",
+      "date": "2026-10-24",
+      "runners": 12,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 12,
+          "jockey_name": "石川倭"
+        }
+      ],
+      "official_result_sha256": "00c5780e854b88a3e9a849fe481dd209ec818e2758292c8142a4f7a3a9c091d8",
+      "eligible": true
+    },
+    {
+      "race_id": "202604040401",
+      "date": "2026-10-25",
+      "runners": 13,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "98975822ffeb90e8c6cc49bc6fce8772458e87d062bd34a00113879cfb91b11c",
+      "eligible": true
+    },
+    {
+      "race_id": "202604040402",
+      "date": "2026-10-25",
+      "runners": 10,
+      "reasons": [
+        "PDF_FIELD_OR_RESULT_REVIEW",
+        "ROSTER_OR_START_STATUS_UNVERIFIED",
+        "FINISH_ORDER_UNVERIFIED"
+      ],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "98975822ffeb90e8c6cc49bc6fce8772458e87d062bd34a00113879cfb91b11c",
+      "eligible": false
+    },
+    {
+      "race_id": "202604040403",
+      "date": "2026-10-25",
+      "runners": 18,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 16,
+          "horse_name": "ムーンパッセ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "98975822ffeb90e8c6cc49bc6fce8772458e87d062bd34a00113879cfb91b11c",
+      "eligible": false
+    },
+    {
+      "race_id": "202604040404",
+      "date": "2026-10-25",
+      "runners": 13,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "98975822ffeb90e8c6cc49bc6fce8772458e87d062bd34a00113879cfb91b11c",
+      "eligible": true
+    },
+    {
+      "race_id": "202604040405",
+      "date": "2026-10-25",
+      "runners": 18,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 1,
+          "horse_name": "ミスターキリシマ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 3,
+          "horse_name": "アルジャンレオ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 4,
+          "horse_name": "オーケープライム",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 6,
+          "horse_name": "シャトースタービル",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 7,
+          "horse_name": "パーシビア",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 8,
+          "horse_name": "マリンスター",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 10,
+          "horse_name": "パロディ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 11,
+          "horse_name": "エクセルスカイ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 12,
+          "horse_name": "タケル",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 13,
+          "horse_name": "バックトゥザスター",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 14,
+          "horse_name": "ナバラ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "98975822ffeb90e8c6cc49bc6fce8772458e87d062bd34a00113879cfb91b11c",
+      "eligible": false
+    },
+    {
+      "race_id": "202604040406",
+      "date": "2026-10-25",
+      "runners": 11,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "98975822ffeb90e8c6cc49bc6fce8772458e87d062bd34a00113879cfb91b11c",
+      "eligible": true
+    },
+    {
+      "race_id": "202604040407",
+      "date": "2026-10-25",
+      "runners": 14,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "98975822ffeb90e8c6cc49bc6fce8772458e87d062bd34a00113879cfb91b11c",
+      "eligible": true
+    },
+    {
+      "race_id": "202604040408",
+      "date": "2026-10-25",
+      "runners": 14,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "98975822ffeb90e8c6cc49bc6fce8772458e87d062bd34a00113879cfb91b11c",
+      "eligible": true
+    },
+    {
+      "race_id": "202604040409",
+      "date": "2026-10-25",
+      "runners": 14,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "98975822ffeb90e8c6cc49bc6fce8772458e87d062bd34a00113879cfb91b11c",
+      "eligible": true
+    },
+    {
+      "race_id": "202604040410",
+      "date": "2026-10-25",
+      "runners": 12,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "98975822ffeb90e8c6cc49bc6fce8772458e87d062bd34a00113879cfb91b11c",
+      "eligible": true
+    },
+    {
+      "race_id": "202604040411",
+      "date": "2026-10-25",
+      "runners": 17,
+      "reasons": [
+        "PDF_FIELD_OR_RESULT_REVIEW",
+        "ROSTER_OR_START_STATUS_UNVERIFIED",
+        "FINISH_ORDER_UNVERIFIED"
+      ],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "98975822ffeb90e8c6cc49bc6fce8772458e87d062bd34a00113879cfb91b11c",
+      "eligible": false
+    },
+    {
+      "race_id": "202604040412",
+      "date": "2026-10-25",
+      "runners": 12,
+      "reasons": [
+        "PDF_FIELD_OR_RESULT_REVIEW",
+        "ROSTER_OR_START_STATUS_UNVERIFIED",
+        "FINISH_ORDER_UNVERIFIED"
+      ],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "98975822ffeb90e8c6cc49bc6fce8772458e87d062bd34a00113879cfb91b11c",
+      "eligible": false
+    },
+    {
+      "race_id": "202605040901",
+      "date": "2026-10-25",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "7e03dd70da512bc3ef71e34f97ca28f8f768cf128220dcc432f7662153ad7c85",
+      "eligible": true
+    },
+    {
+      "race_id": "202605040902",
+      "date": "2026-10-25",
+      "runners": 7,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "7e03dd70da512bc3ef71e34f97ca28f8f768cf128220dcc432f7662153ad7c85",
+      "eligible": true
+    },
+    {
+      "race_id": "202605040903",
+      "date": "2026-10-25",
+      "runners": 12,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "7e03dd70da512bc3ef71e34f97ca28f8f768cf128220dcc432f7662153ad7c85",
+      "eligible": true
+    },
+    {
+      "race_id": "202605040904",
+      "date": "2026-10-25",
+      "runners": 11,
+      "reasons": [
+        "OBSTACLE_OR_UNVERIFIED_SURFACE",
+        "PDF_FIELD_OR_RESULT_REVIEW",
+        "REPARSE_RACE_MISMATCH",
+        "RACE_METADATA_UNVERIFIED",
+        "ROSTER_OR_START_STATUS_UNVERIFIED",
+        "FINISH_ORDER_UNVERIFIED"
+      ],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "7e03dd70da512bc3ef71e34f97ca28f8f768cf128220dcc432f7662153ad7c85",
+      "eligible": false
+    },
+    {
+      "race_id": "202605040905",
+      "date": "2026-10-25",
+      "runners": 13,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 2,
+          "horse_name": "テンダネス",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 4,
+          "horse_name": "キタノクラウド",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 9,
+          "horse_name": "グラスリズム",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 13,
+          "horse_name": "アンベリール",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "7e03dd70da512bc3ef71e34f97ca28f8f768cf128220dcc432f7662153ad7c85",
+      "eligible": false
+    },
+    {
+      "race_id": "202605040906",
+      "date": "2026-10-25",
+      "runners": 16,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 1,
+          "horse_name": "リアスドール",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 5,
+          "horse_name": "ナンヨーカラフル",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 10,
+          "horse_name": "ニャンコ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 11,
+          "horse_name": "クリスタルシュガー",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 15,
+          "horse_name": "チャジャッタ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "7e03dd70da512bc3ef71e34f97ca28f8f768cf128220dcc432f7662153ad7c85",
+      "eligible": false
+    },
+    {
+      "race_id": "202605040907",
+      "date": "2026-10-25",
+      "runners": 15,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "7e03dd70da512bc3ef71e34f97ca28f8f768cf128220dcc432f7662153ad7c85",
+      "eligible": true
+    },
+    {
+      "race_id": "202605040908",
+      "date": "2026-10-25",
+      "runners": 18,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "7e03dd70da512bc3ef71e34f97ca28f8f768cf128220dcc432f7662153ad7c85",
+      "eligible": true
+    },
+    {
+      "race_id": "202605040909",
+      "date": "2026-10-25",
+      "runners": 11,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "7e03dd70da512bc3ef71e34f97ca28f8f768cf128220dcc432f7662153ad7c85",
+      "eligible": true
+    },
+    {
+      "race_id": "202605040910",
+      "date": "2026-10-25",
+      "runners": 9,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "7e03dd70da512bc3ef71e34f97ca28f8f768cf128220dcc432f7662153ad7c85",
+      "eligible": true
+    },
+    {
+      "race_id": "202605040911",
+      "date": "2026-10-25",
+      "runners": 16,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 13,
+          "horse_name": "リュウノフライト",
+          "birth_year": 2023,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 9,
+          "jockey_name": "三浦皇成ロ"
+        }
+      ],
+      "official_result_sha256": "7e03dd70da512bc3ef71e34f97ca28f8f768cf128220dcc432f7662153ad7c85",
+      "eligible": false
+    },
+    {
+      "race_id": "202605040912",
+      "date": "2026-10-25",
+      "runners": 13,
+      "reasons": [
+        "PDF_FIELD_OR_RESULT_REVIEW",
+        "ROSTER_OR_START_STATUS_UNVERIFIED",
+        "FINISH_ORDER_UNVERIFIED"
+      ],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "7e03dd70da512bc3ef71e34f97ca28f8f768cf128220dcc432f7662153ad7c85",
+      "eligible": false
+    },
+    {
+      "race_id": "202608040901",
+      "date": "2026-10-25",
+      "runners": 8,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 4,
+          "horse_name": "ミール",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "b3ce83cc41fdfc6a96272ba4b0b2e72b00a3d96249a19f71f026e444782878fd",
+      "eligible": false
+    },
+    {
+      "race_id": "202608040902",
+      "date": "2026-10-25",
+      "runners": 10,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "b3ce83cc41fdfc6a96272ba4b0b2e72b00a3d96249a19f71f026e444782878fd",
+      "eligible": true
+    },
+    {
+      "race_id": "202608040903",
+      "date": "2026-10-25",
+      "runners": 9,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "b3ce83cc41fdfc6a96272ba4b0b2e72b00a3d96249a19f71f026e444782878fd",
+      "eligible": true
+    },
+    {
+      "race_id": "202608040904",
+      "date": "2026-10-25",
+      "runners": 16,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 2,
+          "horse_name": "サイボーグ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 4,
+          "horse_name": "マーゴットヴィム",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 5,
+          "horse_name": "ヤソタケル",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 7,
+          "horse_name": "スナークゴーギャン",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 8,
+          "horse_name": "スマートサロン",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 10,
+          "horse_name": "メイショウアンブル",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 11,
+          "horse_name": "パッションシーザー",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 12,
+          "horse_name": "アランチャ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 14,
+          "horse_name": "オウゴンノヤ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 16,
+          "horse_name": "テムルヴァン",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "b3ce83cc41fdfc6a96272ba4b0b2e72b00a3d96249a19f71f026e444782878fd",
+      "eligible": false
+    },
+    {
+      "race_id": "202608040905",
+      "date": "2026-10-25",
+      "runners": 8,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 1,
+          "horse_name": "ノイエルング",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "b3ce83cc41fdfc6a96272ba4b0b2e72b00a3d96249a19f71f026e444782878fd",
+      "eligible": false
+    },
+    {
+      "race_id": "202608040906",
+      "date": "2026-10-25",
+      "runners": 12,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 6,
+          "jockey_name": "池添謙一タ"
+        }
+      ],
+      "official_result_sha256": "b3ce83cc41fdfc6a96272ba4b0b2e72b00a3d96249a19f71f026e444782878fd",
+      "eligible": true
+    },
+    {
+      "race_id": "202608040907",
+      "date": "2026-10-25",
+      "runners": 9,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "b3ce83cc41fdfc6a96272ba4b0b2e72b00a3d96249a19f71f026e444782878fd",
+      "eligible": true
+    },
+    {
+      "race_id": "202608040908",
+      "date": "2026-10-25",
+      "runners": 18,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "b3ce83cc41fdfc6a96272ba4b0b2e72b00a3d96249a19f71f026e444782878fd",
+      "eligible": true
+    },
+    {
+      "race_id": "202608040909",
+      "date": "2026-10-25",
+      "runners": 9,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "b3ce83cc41fdfc6a96272ba4b0b2e72b00a3d96249a19f71f026e444782878fd",
+      "eligible": true
+    },
+    {
+      "race_id": "202608040910",
+      "date": "2026-10-25",
+      "runners": 15,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "b3ce83cc41fdfc6a96272ba4b0b2e72b00a3d96249a19f71f026e444782878fd",
+      "eligible": true
+    },
+    {
+      "race_id": "202608040911",
+      "date": "2026-10-25",
+      "runners": 18,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "b3ce83cc41fdfc6a96272ba4b0b2e72b00a3d96249a19f71f026e444782878fd",
+      "eligible": true
+    },
+    {
+      "race_id": "202608040912",
+      "date": "2026-10-25",
+      "runners": 12,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "b3ce83cc41fdfc6a96272ba4b0b2e72b00a3d96249a19f71f026e444782878fd",
+      "eligible": true
+    },
+    {
+      "race_id": "202605041001",
+      "date": "2026-10-31",
+      "runners": 16,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 9,
+          "horse_name": "サイボーグ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "91e6516c46120807e14f8e876ee32a0e3a6ea019dcce161cd4850a0c0b940ac1",
+      "eligible": false
+    },
+    {
+      "race_id": "202605041002",
+      "date": "2026-10-31",
+      "runners": 10,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "91e6516c46120807e14f8e876ee32a0e3a6ea019dcce161cd4850a0c0b940ac1",
+      "eligible": true
+    },
+    {
+      "race_id": "202605041003",
+      "date": "2026-10-31",
+      "runners": 8,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "91e6516c46120807e14f8e876ee32a0e3a6ea019dcce161cd4850a0c0b940ac1",
+      "eligible": true
+    },
+    {
+      "race_id": "202605041004",
+      "date": "2026-10-31",
+      "runners": 16,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 1,
+          "horse_name": "アワフェリシティ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 2,
+          "horse_name": "アマネディル",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 5,
+          "horse_name": "アヘッドオブオール",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 7,
+          "horse_name": "シンクロニシティ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 8,
+          "horse_name": "ピトンピンク",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 11,
+          "horse_name": "ナニワダマシイ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 12,
+          "horse_name": "レーヴマジック",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 13,
+          "horse_name": "チェンジエッジ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 14,
+          "horse_name": "エコロガルディア",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 15,
+          "horse_name": "エマリュウオー",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 16,
+          "horse_name": "グランドバッシュ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "91e6516c46120807e14f8e876ee32a0e3a6ea019dcce161cd4850a0c0b940ac1",
+      "eligible": false
+    },
+    {
+      "race_id": "202605041005",
+      "date": "2026-10-31",
+      "runners": 9,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 4,
+          "horse_name": "ヴィルアペックス",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 7,
+          "horse_name": "シャルマンスリール",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "91e6516c46120807e14f8e876ee32a0e3a6ea019dcce161cd4850a0c0b940ac1",
+      "eligible": false
+    },
+    {
+      "race_id": "202605041006",
+      "date": "2026-10-31",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "91e6516c46120807e14f8e876ee32a0e3a6ea019dcce161cd4850a0c0b940ac1",
+      "eligible": true
+    },
+    {
+      "race_id": "202605041007",
+      "date": "2026-10-31",
+      "runners": 11,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "91e6516c46120807e14f8e876ee32a0e3a6ea019dcce161cd4850a0c0b940ac1",
+      "eligible": true
+    },
+    {
+      "race_id": "202605041008",
+      "date": "2026-10-31",
+      "runners": 13,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "91e6516c46120807e14f8e876ee32a0e3a6ea019dcce161cd4850a0c0b940ac1",
+      "eligible": true
+    },
+    {
+      "race_id": "202605041009",
+      "date": "2026-10-31",
+      "runners": 14,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "91e6516c46120807e14f8e876ee32a0e3a6ea019dcce161cd4850a0c0b940ac1",
+      "eligible": true
+    },
+    {
+      "race_id": "202605041010",
+      "date": "2026-10-31",
+      "runners": 10,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "91e6516c46120807e14f8e876ee32a0e3a6ea019dcce161cd4850a0c0b940ac1",
+      "eligible": true
+    },
+    {
+      "race_id": "202605041011",
+      "date": "2026-10-31",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "91e6516c46120807e14f8e876ee32a0e3a6ea019dcce161cd4850a0c0b940ac1",
+      "eligible": true
+    },
+    {
+      "race_id": "202605041012",
+      "date": "2026-10-31",
+      "runners": 12,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "91e6516c46120807e14f8e876ee32a0e3a6ea019dcce161cd4850a0c0b940ac1",
+      "eligible": true
+    },
+    {
+      "race_id": "202608041001",
+      "date": "2026-10-31",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "e959a8516332290864caabe50d45f222809ec7dfb70653cc7cba474a4677bd66",
+      "eligible": true
+    },
+    {
+      "race_id": "202608041002",
+      "date": "2026-10-31",
+      "runners": 10,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 4,
+          "horse_name": "ジューンルル",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "e959a8516332290864caabe50d45f222809ec7dfb70653cc7cba474a4677bd66",
+      "eligible": false
+    },
+    {
+      "race_id": "202608041003",
+      "date": "2026-10-31",
+      "runners": 8,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "e959a8516332290864caabe50d45f222809ec7dfb70653cc7cba474a4677bd66",
+      "eligible": true
+    },
+    {
+      "race_id": "202608041004",
+      "date": "2026-10-31",
+      "runners": 10,
+      "reasons": [
+        "OBSTACLE_OR_UNVERIFIED_SURFACE",
+        "PDF_FIELD_OR_RESULT_REVIEW",
+        "REPARSE_RACE_MISMATCH",
+        "RACE_METADATA_UNVERIFIED",
+        "ROSTER_OR_START_STATUS_UNVERIFIED",
+        "FINISH_ORDER_UNVERIFIED"
+      ],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "e959a8516332290864caabe50d45f222809ec7dfb70653cc7cba474a4677bd66",
+      "eligible": false
+    },
+    {
+      "race_id": "202608041005",
+      "date": "2026-10-31",
+      "runners": 13,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 3,
+          "horse_name": "トゥーリ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 13,
+          "horse_name": "マンハッタンモーン",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "e959a8516332290864caabe50d45f222809ec7dfb70653cc7cba474a4677bd66",
+      "eligible": false
+    },
+    {
+      "race_id": "202608041006",
+      "date": "2026-10-31",
+      "runners": 16,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 2,
+          "horse_name": "モアザンヴォルト",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 5,
+          "horse_name": "キングゴールド",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 6,
+          "horse_name": "クリコリンダ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 7,
+          "horse_name": "ドリームハロウ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 11,
+          "horse_name": "ナムラウルフ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 13,
+          "horse_name": "ルシエルノーブル",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 15,
+          "horse_name": "マスターピース",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 16,
+          "horse_name": "ビップカレッジ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "e959a8516332290864caabe50d45f222809ec7dfb70653cc7cba474a4677bd66",
+      "eligible": false
+    },
+    {
+      "race_id": "202608041007",
+      "date": "2026-10-31",
+      "runners": 12,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 7,
+          "jockey_name": "松山弘平フ"
+        }
+      ],
+      "official_result_sha256": "e959a8516332290864caabe50d45f222809ec7dfb70653cc7cba474a4677bd66",
+      "eligible": true
+    },
+    {
+      "race_id": "202608041008",
+      "date": "2026-10-31",
+      "runners": 14,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "e959a8516332290864caabe50d45f222809ec7dfb70653cc7cba474a4677bd66",
+      "eligible": true
+    },
+    {
+      "race_id": "202608041009",
+      "date": "2026-10-31",
+      "runners": 10,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "e959a8516332290864caabe50d45f222809ec7dfb70653cc7cba474a4677bd66",
+      "eligible": true
+    },
+    {
+      "race_id": "202608041010",
+      "date": "2026-10-31",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "e959a8516332290864caabe50d45f222809ec7dfb70653cc7cba474a4677bd66",
+      "eligible": true
+    },
+    {
+      "race_id": "202608041011",
+      "date": "2026-10-31",
+      "runners": 11,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "e959a8516332290864caabe50d45f222809ec7dfb70653cc7cba474a4677bd66",
+      "eligible": true
+    },
+    {
+      "race_id": "202608041012",
+      "date": "2026-10-31",
+      "runners": 18,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "e959a8516332290864caabe50d45f222809ec7dfb70653cc7cba474a4677bd66",
+      "eligible": true
+    },
+    {
+      "race_id": "202605041101",
+      "date": "2026-11-01",
+      "runners": 15,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 10,
+          "horse_name": "チャジャッタ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "46bda86e74f7bf95426f831d8ff6ddc156f8e6982fc3eb5501c766267f76db03",
+      "eligible": false
+    },
+    {
+      "race_id": "202605041102",
+      "date": "2026-11-01",
+      "runners": 16,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 1,
+          "horse_name": "カリメラ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "46bda86e74f7bf95426f831d8ff6ddc156f8e6982fc3eb5501c766267f76db03",
+      "eligible": false
+    },
+    {
+      "race_id": "202605041103",
+      "date": "2026-11-01",
+      "runners": 9,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "46bda86e74f7bf95426f831d8ff6ddc156f8e6982fc3eb5501c766267f76db03",
+      "eligible": true
+    },
+    {
+      "race_id": "202605041104",
+      "date": "2026-11-01",
+      "runners": 14,
+      "reasons": [
+        "PDF_FIELD_OR_RESULT_REVIEW",
+        "ROSTER_OR_START_STATUS_UNVERIFIED",
+        "FINISH_ORDER_UNVERIFIED"
+      ],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "46bda86e74f7bf95426f831d8ff6ddc156f8e6982fc3eb5501c766267f76db03",
+      "eligible": false
+    },
+    {
+      "race_id": "202605041105",
+      "date": "2026-11-01",
+      "runners": 8,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 1,
+          "horse_name": "ショウナンサザン",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 4,
+          "horse_name": "ベルウッドイタル",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 5,
+          "horse_name": "アドマイヤミラ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 7,
+          "horse_name": "キャナルタウン",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "46bda86e74f7bf95426f831d8ff6ddc156f8e6982fc3eb5501c766267f76db03",
+      "eligible": false
+    },
+    {
+      "race_id": "202605041106",
+      "date": "2026-11-01",
+      "runners": 15,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "46bda86e74f7bf95426f831d8ff6ddc156f8e6982fc3eb5501c766267f76db03",
+      "eligible": true
+    },
+    {
+      "race_id": "202605041107",
+      "date": "2026-11-01",
+      "runners": 15,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "46bda86e74f7bf95426f831d8ff6ddc156f8e6982fc3eb5501c766267f76db03",
+      "eligible": true
+    },
+    {
+      "race_id": "202605041108",
+      "date": "2026-11-01",
+      "runners": 8,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "46bda86e74f7bf95426f831d8ff6ddc156f8e6982fc3eb5501c766267f76db03",
+      "eligible": true
+    },
+    {
+      "race_id": "202605041109",
+      "date": "2026-11-01",
+      "runners": 14,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "46bda86e74f7bf95426f831d8ff6ddc156f8e6982fc3eb5501c766267f76db03",
+      "eligible": true
+    },
+    {
+      "race_id": "202605041110",
+      "date": "2026-11-01",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "46bda86e74f7bf95426f831d8ff6ddc156f8e6982fc3eb5501c766267f76db03",
+      "eligible": true
+    },
+    {
+      "race_id": "202605041111",
+      "date": "2026-11-01",
+      "runners": 17,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "46bda86e74f7bf95426f831d8ff6ddc156f8e6982fc3eb5501c766267f76db03",
+      "eligible": true
+    },
+    {
+      "race_id": "202605041112",
+      "date": "2026-11-01",
+      "runners": 14,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 14,
+          "jockey_name": "丹内祐次タ"
+        }
+      ],
+      "official_result_sha256": "46bda86e74f7bf95426f831d8ff6ddc156f8e6982fc3eb5501c766267f76db03",
+      "eligible": true
+    },
+    {
+      "race_id": "202608041101",
+      "date": "2026-11-01",
+      "runners": 11,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 9,
+          "horse_name": "スマートサロン",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "b3fab5470ab821621e042e1654448ddfdb51ae4011b1bce0e45e8115b7ca2af5",
+      "eligible": false
+    },
+    {
+      "race_id": "202608041102",
+      "date": "2026-11-01",
+      "runners": 13,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 8,
+          "horse_name": "アンベリール",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "b3fab5470ab821621e042e1654448ddfdb51ae4011b1bce0e45e8115b7ca2af5",
+      "eligible": false
+    },
+    {
+      "race_id": "202608041103",
+      "date": "2026-11-01",
+      "runners": 12,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "b3fab5470ab821621e042e1654448ddfdb51ae4011b1bce0e45e8115b7ca2af5",
+      "eligible": true
+    },
+    {
+      "race_id": "202608041104",
+      "date": "2026-11-01",
+      "runners": 13,
+      "reasons": [
+        "OBSTACLE_OR_UNVERIFIED_SURFACE",
+        "PDF_FIELD_OR_RESULT_REVIEW",
+        "REPARSE_RACE_MISMATCH",
+        "RACE_METADATA_UNVERIFIED",
+        "ROSTER_OR_START_STATUS_UNVERIFIED",
+        "FINISH_ORDER_UNVERIFIED"
+      ],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "b3fab5470ab821621e042e1654448ddfdb51ae4011b1bce0e45e8115b7ca2af5",
+      "eligible": false
+    },
+    {
+      "race_id": "202608041105",
+      "date": "2026-11-01",
+      "runners": 17,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 1,
+          "horse_name": "サヨノディーディー",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 2,
+          "horse_name": "サンオブシディアン",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 9,
+          "horse_name": "ラブリーセブン",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 13,
+          "horse_name": "ウルスス",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 14,
+          "horse_name": "エスヴェドラ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "b3fab5470ab821621e042e1654448ddfdb51ae4011b1bce0e45e8115b7ca2af5",
+      "eligible": false
+    },
+    {
+      "race_id": "202608041106",
+      "date": "2026-11-01",
+      "runners": 16,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 3,
+          "horse_name": "シャーマット",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 6,
+          "horse_name": "タイセイアレグロ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 11,
+          "horse_name": "ロゼブレイズ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 12,
+          "horse_name": "アラパリパリョー",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 13,
+          "horse_name": "サイモンホライズン",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 14,
+          "horse_name": "バンブトンウーノ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 15,
+          "jockey_name": "渡辺竜也"
+        }
+      ],
+      "official_result_sha256": "b3fab5470ab821621e042e1654448ddfdb51ae4011b1bce0e45e8115b7ca2af5",
+      "eligible": false
+    },
+    {
+      "race_id": "202608041107",
+      "date": "2026-11-01",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 5,
+          "jockey_name": "渡辺竜也"
+        }
+      ],
+      "official_result_sha256": "b3fab5470ab821621e042e1654448ddfdb51ae4011b1bce0e45e8115b7ca2af5",
+      "eligible": true
+    },
+    {
+      "race_id": "202608041108",
+      "date": "2026-11-01",
+      "runners": 14,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "b3fab5470ab821621e042e1654448ddfdb51ae4011b1bce0e45e8115b7ca2af5",
+      "eligible": true
+    },
+    {
+      "race_id": "202608041109",
+      "date": "2026-11-01",
+      "runners": 10,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "b3fab5470ab821621e042e1654448ddfdb51ae4011b1bce0e45e8115b7ca2af5",
+      "eligible": true
+    },
+    {
+      "race_id": "202608041110",
+      "date": "2026-11-01",
+      "runners": 9,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "b3fab5470ab821621e042e1654448ddfdb51ae4011b1bce0e45e8115b7ca2af5",
+      "eligible": true
+    },
+    {
+      "race_id": "202608041111",
+      "date": "2026-11-01",
+      "runners": 13,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "b3fab5470ab821621e042e1654448ddfdb51ae4011b1bce0e45e8115b7ca2af5",
+      "eligible": true
+    },
+    {
+      "race_id": "202608041112",
+      "date": "2026-11-01",
+      "runners": 13,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 9,
+          "jockey_name": "渡辺竜也"
+        }
+      ],
+      "official_result_sha256": "b3fab5470ab821621e042e1654448ddfdb51ae4011b1bce0e45e8115b7ca2af5",
+      "eligible": true
+    },
+    {
+      "race_id": "202603030101",
+      "date": "2026-11-07",
+      "runners": 15,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 13,
+          "horse_name": "コウユーキミガイテ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "c3a6993553c383f6e809a257831b3a6f7964cf1f261cae60a190103b6fe432b4",
+      "eligible": false
+    },
+    {
+      "race_id": "202603030102",
+      "date": "2026-11-07",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "c3a6993553c383f6e809a257831b3a6f7964cf1f261cae60a190103b6fe432b4",
+      "eligible": true
+    },
+    {
+      "race_id": "202603030103",
+      "date": "2026-11-07",
+      "runners": 15,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "c3a6993553c383f6e809a257831b3a6f7964cf1f261cae60a190103b6fe432b4",
+      "eligible": true
+    },
+    {
+      "race_id": "202603030104",
+      "date": "2026-11-07",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "c3a6993553c383f6e809a257831b3a6f7964cf1f261cae60a190103b6fe432b4",
+      "eligible": true
+    },
+    {
+      "race_id": "202603030105",
+      "date": "2026-11-07",
+      "runners": 16,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 3,
+          "horse_name": "デルタウィング",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 8,
+          "horse_name": "ボールドサンダー",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 9,
+          "horse_name": "ビッグダイヤ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 10,
+          "horse_name": "ジェンジューファー",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 11,
+          "horse_name": "ブランル",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 13,
+          "horse_name": "ブルーレジェンド",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 14,
+          "horse_name": "ショウブファミリー",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 15,
+          "horse_name": "ニシノカグヤ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 16,
+          "horse_name": "エスシーザラ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "c3a6993553c383f6e809a257831b3a6f7964cf1f261cae60a190103b6fe432b4",
+      "eligible": false
+    },
+    {
+      "race_id": "202603030106",
+      "date": "2026-11-07",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "c3a6993553c383f6e809a257831b3a6f7964cf1f261cae60a190103b6fe432b4",
+      "eligible": true
+    },
+    {
+      "race_id": "202603030107",
+      "date": "2026-11-07",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "c3a6993553c383f6e809a257831b3a6f7964cf1f261cae60a190103b6fe432b4",
+      "eligible": true
+    },
+    {
+      "race_id": "202603030108",
+      "date": "2026-11-07",
+      "runners": 16,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 14,
+          "horse_name": "ユーダイモニア",
+          "birth_year": 2023,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "c3a6993553c383f6e809a257831b3a6f7964cf1f261cae60a190103b6fe432b4",
+      "eligible": false
+    },
+    {
+      "race_id": "202603030109",
+      "date": "2026-11-07",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "c3a6993553c383f6e809a257831b3a6f7964cf1f261cae60a190103b6fe432b4",
+      "eligible": true
+    },
+    {
+      "race_id": "202603030110",
+      "date": "2026-11-07",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "c3a6993553c383f6e809a257831b3a6f7964cf1f261cae60a190103b6fe432b4",
+      "eligible": true
+    },
+    {
+      "race_id": "202603030111",
+      "date": "2026-11-07",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "c3a6993553c383f6e809a257831b3a6f7964cf1f261cae60a190103b6fe432b4",
+      "eligible": true
+    },
+    {
+      "race_id": "202603030112",
+      "date": "2026-11-07",
+      "runners": 15,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "c3a6993553c383f6e809a257831b3a6f7964cf1f261cae60a190103b6fe432b4",
+      "eligible": true
+    },
+    {
+      "race_id": "202605050101",
+      "date": "2026-11-07",
+      "runners": 11,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 3,
+          "horse_name": "ピトンピンク",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "7cf945b9be7dec8c217a864b46654dc093120e8d8844ccf728d82c186132e0d4",
+      "eligible": false
+    },
+    {
+      "race_id": "202605050102",
+      "date": "2026-11-07",
+      "runners": 13,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 3,
+          "horse_name": "イチザサンダー",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 8,
+          "jockey_name": "☆長浜鴻緒7"
+        }
+      ],
+      "official_result_sha256": "7cf945b9be7dec8c217a864b46654dc093120e8d8844ccf728d82c186132e0d4",
+      "eligible": false
+    },
+    {
+      "race_id": "202605050103",
+      "date": "2026-11-07",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "7cf945b9be7dec8c217a864b46654dc093120e8d8844ccf728d82c186132e0d4",
+      "eligible": true
+    },
+    {
+      "race_id": "202605050104",
+      "date": "2026-11-07",
+      "runners": 10,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "7cf945b9be7dec8c217a864b46654dc093120e8d8844ccf728d82c186132e0d4",
+      "eligible": true
+    },
+    {
+      "race_id": "202605050105",
+      "date": "2026-11-07",
+      "runners": 16,
+      "reasons": [
+        "PDF_FIELD_OR_RESULT_REVIEW",
+        "ROSTER_OR_START_STATUS_UNVERIFIED",
+        "FINISH_ORDER_UNVERIFIED"
+      ],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "7cf945b9be7dec8c217a864b46654dc093120e8d8844ccf728d82c186132e0d4",
+      "eligible": false
+    },
+    {
+      "race_id": "202605050106",
+      "date": "2026-11-07",
+      "runners": 16,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 6,
+          "horse_name": "テーオータイガー",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 9,
+          "horse_name": "タカシーズ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 11,
+          "horse_name": "ラマナス",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 12,
+          "horse_name": "サメーダン",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 13,
+          "horse_name": "タマモホッピング",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 14,
+          "horse_name": "ゴルトエスピガ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 16,
+          "horse_name": "カガフレイヤ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "7cf945b9be7dec8c217a864b46654dc093120e8d8844ccf728d82c186132e0d4",
+      "eligible": false
+    },
+    {
+      "race_id": "202605050107",
+      "date": "2026-11-07",
+      "runners": 18,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 1,
+          "horse_name": "プッシュザボタン",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 5,
+          "horse_name": "ルージュマイヤー",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 6,
+          "horse_name": "フレミングフラッグ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 7,
+          "horse_name": "クロスザナイル",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 9,
+          "horse_name": "カレラ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 13,
+          "horse_name": "アンヴォルトワ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 18,
+          "horse_name": "キタノレイナ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "7cf945b9be7dec8c217a864b46654dc093120e8d8844ccf728d82c186132e0d4",
+      "eligible": false
+    },
+    {
+      "race_id": "202605050108",
+      "date": "2026-11-07",
+      "runners": 10,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "7cf945b9be7dec8c217a864b46654dc093120e8d8844ccf728d82c186132e0d4",
+      "eligible": true
+    },
+    {
+      "race_id": "202605050109",
+      "date": "2026-11-07",
+      "runners": 15,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 9,
+          "horse_name": "モエレサワンミヤギ",
+          "birth_year": 2023,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "7cf945b9be7dec8c217a864b46654dc093120e8d8844ccf728d82c186132e0d4",
+      "eligible": false
+    },
+    {
+      "race_id": "202605050110",
+      "date": "2026-11-07",
+      "runners": 11,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "7cf945b9be7dec8c217a864b46654dc093120e8d8844ccf728d82c186132e0d4",
+      "eligible": true
+    },
+    {
+      "race_id": "202605050111",
+      "date": "2026-11-07",
+      "runners": 10,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "7cf945b9be7dec8c217a864b46654dc093120e8d8844ccf728d82c186132e0d4",
+      "eligible": true
+    },
+    {
+      "race_id": "202605050112",
+      "date": "2026-11-07",
+      "runners": 18,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "7cf945b9be7dec8c217a864b46654dc093120e8d8844ccf728d82c186132e0d4",
+      "eligible": true
+    },
+    {
+      "race_id": "202608050101",
+      "date": "2026-11-07",
+      "runners": 9,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "aba3140359b910416805f794e6b1a23c08a635529ce07c14274dc500645f0197",
+      "eligible": true
+    },
+    {
+      "race_id": "202608050102",
+      "date": "2026-11-07",
+      "runners": 15,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 13,
+          "horse_name": "アルジャンレオ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "aba3140359b910416805f794e6b1a23c08a635529ce07c14274dc500645f0197",
+      "eligible": false
+    },
+    {
+      "race_id": "202608050103",
+      "date": "2026-11-07",
+      "runners": 13,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 4,
+          "horse_name": "ノーブルセプター",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "aba3140359b910416805f794e6b1a23c08a635529ce07c14274dc500645f0197",
+      "eligible": false
+    },
+    {
+      "race_id": "202608050104",
+      "date": "2026-11-07",
+      "runners": 15,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "aba3140359b910416805f794e6b1a23c08a635529ce07c14274dc500645f0197",
+      "eligible": true
+    },
+    {
+      "race_id": "202608050105",
+      "date": "2026-11-07",
+      "runners": 8,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 4,
+          "horse_name": "ヴァリアントソード",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "aba3140359b910416805f794e6b1a23c08a635529ce07c14274dc500645f0197",
+      "eligible": false
+    },
+    {
+      "race_id": "202608050106",
+      "date": "2026-11-07",
+      "runners": 11,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 1,
+          "horse_name": "シニスターカイザー",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 2,
+          "horse_name": "ディヴァインジャン",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 4,
+          "horse_name": "ショウナンバラモン",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 5,
+          "horse_name": "キタノジョー",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 7,
+          "horse_name": "タガノスパーク",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 9,
+          "horse_name": "ショウサンキング",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 10,
+          "horse_name": "チャンピオンリング",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "aba3140359b910416805f794e6b1a23c08a635529ce07c14274dc500645f0197",
+      "eligible": false
+    },
+    {
+      "race_id": "202608050107",
+      "date": "2026-11-07",
+      "runners": 11,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "aba3140359b910416805f794e6b1a23c08a635529ce07c14274dc500645f0197",
+      "eligible": true
+    },
+    {
+      "race_id": "202608050108",
+      "date": "2026-11-07",
+      "runners": 9,
+      "reasons": [
+        "OBSTACLE_OR_UNVERIFIED_SURFACE"
+      ],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "aba3140359b910416805f794e6b1a23c08a635529ce07c14274dc500645f0197",
+      "eligible": false
+    },
+    {
+      "race_id": "202608050109",
+      "date": "2026-11-07",
+      "runners": 10,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "aba3140359b910416805f794e6b1a23c08a635529ce07c14274dc500645f0197",
+      "eligible": true
+    },
+    {
+      "race_id": "202608050110",
+      "date": "2026-11-07",
+      "runners": 14,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "aba3140359b910416805f794e6b1a23c08a635529ce07c14274dc500645f0197",
+      "eligible": true
+    },
+    {
+      "race_id": "202608050111",
+      "date": "2026-11-07",
+      "runners": 16,
+      "reasons": [
+        "PDF_FIELD_OR_RESULT_REVIEW",
+        "ROSTER_OR_START_STATUS_UNVERIFIED",
+        "FINISH_ORDER_UNVERIFIED"
+      ],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "aba3140359b910416805f794e6b1a23c08a635529ce07c14274dc500645f0197",
+      "eligible": false
+    },
+    {
+      "race_id": "202608050112",
+      "date": "2026-11-07",
+      "runners": 17,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "aba3140359b910416805f794e6b1a23c08a635529ce07c14274dc500645f0197",
+      "eligible": true
+    },
+    {
+      "race_id": "202603030201",
+      "date": "2026-11-08",
+      "runners": 16,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 6,
+          "horse_name": "ルージュロア",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 10,
+          "horse_name": "ヒガンバナ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 13,
+          "horse_name": "ヴォルールドクール",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 16,
+          "horse_name": "スマイルハープ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 15,
+          "jockey_name": "小沢大仁ま"
+        }
+      ],
+      "official_result_sha256": "6a60c60ce6f2a2390b54d208ab607f076a2216909d82821994b3732c06d0eef2",
+      "eligible": false
+    },
+    {
+      "race_id": "202603030202",
+      "date": "2026-11-08",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "6a60c60ce6f2a2390b54d208ab607f076a2216909d82821994b3732c06d0eef2",
+      "eligible": true
+    },
+    {
+      "race_id": "202603030203",
+      "date": "2026-11-08",
+      "runners": 15,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "6a60c60ce6f2a2390b54d208ab607f076a2216909d82821994b3732c06d0eef2",
+      "eligible": true
+    },
+    {
+      "race_id": "202603030204",
+      "date": "2026-11-08",
+      "runners": 11,
+      "reasons": [
+        "OBSTACLE_OR_UNVERIFIED_SURFACE"
+      ],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "6a60c60ce6f2a2390b54d208ab607f076a2216909d82821994b3732c06d0eef2",
+      "eligible": false
+    },
+    {
+      "race_id": "202603030205",
+      "date": "2026-11-08",
+      "runners": 9,
+      "reasons": [
+        "OBSTACLE_OR_UNVERIFIED_SURFACE"
+      ],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "6a60c60ce6f2a2390b54d208ab607f076a2216909d82821994b3732c06d0eef2",
+      "eligible": false
+    },
+    {
+      "race_id": "202603030206",
+      "date": "2026-11-08",
+      "runners": 15,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 1,
+          "horse_name": "セイウンラミエル",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 3,
+          "horse_name": "パラダイムシフト",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 6,
+          "horse_name": "タイセイブリオン",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 7,
+          "horse_name": "ドンアートマン",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 8,
+          "horse_name": "ガニメデサルーン",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 11,
+          "horse_name": "サンブレイズ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 13,
+          "horse_name": "エルタワー",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 14,
+          "horse_name": "ソポティット",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "6a60c60ce6f2a2390b54d208ab607f076a2216909d82821994b3732c06d0eef2",
+      "eligible": false
+    },
+    {
+      "race_id": "202603030207",
+      "date": "2026-11-08",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 15,
+          "jockey_name": "高杉吏麒ロ"
+        }
+      ],
+      "official_result_sha256": "6a60c60ce6f2a2390b54d208ab607f076a2216909d82821994b3732c06d0eef2",
+      "eligible": true
+    },
+    {
+      "race_id": "202603030208",
+      "date": "2026-11-08",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "6a60c60ce6f2a2390b54d208ab607f076a2216909d82821994b3732c06d0eef2",
+      "eligible": true
+    },
+    {
+      "race_id": "202603030209",
+      "date": "2026-11-08",
+      "runners": 16,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 1,
+          "horse_name": "サトノカイロス",
+          "birth_year": 2022,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "6a60c60ce6f2a2390b54d208ab607f076a2216909d82821994b3732c06d0eef2",
+      "eligible": false
+    },
+    {
+      "race_id": "202603030210",
+      "date": "2026-11-08",
+      "runners": 15,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "6a60c60ce6f2a2390b54d208ab607f076a2216909d82821994b3732c06d0eef2",
+      "eligible": true
+    },
+    {
+      "race_id": "202603030211",
+      "date": "2026-11-08",
+      "runners": 16,
+      "reasons": [
+        "PDF_FIELD_OR_RESULT_REVIEW",
+        "ROSTER_OR_START_STATUS_UNVERIFIED",
+        "FINISH_ORDER_UNVERIFIED"
+      ],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "6a60c60ce6f2a2390b54d208ab607f076a2216909d82821994b3732c06d0eef2",
+      "eligible": false
+    },
+    {
+      "race_id": "202603030212",
+      "date": "2026-11-08",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "6a60c60ce6f2a2390b54d208ab607f076a2216909d82821994b3732c06d0eef2",
+      "eligible": true
+    },
+    {
+      "race_id": "202605050201",
+      "date": "2026-11-08",
+      "runners": 11,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 8,
+          "horse_name": "グラスリズム",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 9,
+          "horse_name": "ナックドリーム",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 8,
+          "jockey_name": "野畑凌"
+        }
+      ],
+      "official_result_sha256": "599332e2561f766af615a69d9d87bb99c6d6bb2a508a95ad099c61bc330b2bfe",
+      "eligible": false
+    },
+    {
+      "race_id": "202605050202",
+      "date": "2026-11-08",
+      "runners": 11,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 6,
+          "horse_name": "クリスタルシュガー",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "599332e2561f766af615a69d9d87bb99c6d6bb2a508a95ad099c61bc330b2bfe",
+      "eligible": false
+    },
+    {
+      "race_id": "202605050203",
+      "date": "2026-11-08",
+      "runners": 15,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 2,
+          "jockey_name": "野畑凌"
+        }
+      ],
+      "official_result_sha256": "599332e2561f766af615a69d9d87bb99c6d6bb2a508a95ad099c61bc330b2bfe",
+      "eligible": true
+    },
+    {
+      "race_id": "202605050204",
+      "date": "2026-11-08",
+      "runners": 16,
+      "reasons": [
+        "PDF_FIELD_OR_RESULT_REVIEW",
+        "ROSTER_OR_START_STATUS_UNVERIFIED",
+        "FINISH_ORDER_UNVERIFIED"
+      ],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "599332e2561f766af615a69d9d87bb99c6d6bb2a508a95ad099c61bc330b2bfe",
+      "eligible": false
+    },
+    {
+      "race_id": "202605050205",
+      "date": "2026-11-08",
+      "runners": 15,
+      "reasons": [
+        "PDF_FIELD_OR_RESULT_REVIEW",
+        "ROSTER_OR_START_STATUS_UNVERIFIED",
+        "FINISH_ORDER_UNVERIFIED"
+      ],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "599332e2561f766af615a69d9d87bb99c6d6bb2a508a95ad099c61bc330b2bfe",
+      "eligible": false
+    },
+    {
+      "race_id": "202605050206",
+      "date": "2026-11-08",
+      "runners": 15,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "599332e2561f766af615a69d9d87bb99c6d6bb2a508a95ad099c61bc330b2bfe",
+      "eligible": true
+    },
+    {
+      "race_id": "202605050207",
+      "date": "2026-11-08",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 10,
+          "jockey_name": "野畑凌"
+        }
+      ],
+      "official_result_sha256": "599332e2561f766af615a69d9d87bb99c6d6bb2a508a95ad099c61bc330b2bfe",
+      "eligible": true
+    },
+    {
+      "race_id": "202605050208",
+      "date": "2026-11-08",
+      "runners": 14,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 11,
+          "jockey_name": "野畑凌"
+        }
+      ],
+      "official_result_sha256": "599332e2561f766af615a69d9d87bb99c6d6bb2a508a95ad099c61bc330b2bfe",
+      "eligible": true
+    },
+    {
+      "race_id": "202605050209",
+      "date": "2026-11-08",
+      "runners": 9,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 1,
+          "horse_name": "ムーンリットデイズ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 1,
+          "jockey_name": "野畑凌"
+        }
+      ],
+      "official_result_sha256": "599332e2561f766af615a69d9d87bb99c6d6bb2a508a95ad099c61bc330b2bfe",
+      "eligible": false
+    },
+    {
+      "race_id": "202605050210",
+      "date": "2026-11-08",
+      "runners": 11,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "599332e2561f766af615a69d9d87bb99c6d6bb2a508a95ad099c61bc330b2bfe",
+      "eligible": true
+    },
+    {
+      "race_id": "202605050211",
+      "date": "2026-11-08",
+      "runners": 18,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "599332e2561f766af615a69d9d87bb99c6d6bb2a508a95ad099c61bc330b2bfe",
+      "eligible": true
+    },
+    {
+      "race_id": "202605050212",
+      "date": "2026-11-08",
+      "runners": 12,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 6,
+          "jockey_name": "野畑凌"
+        }
+      ],
+      "official_result_sha256": "599332e2561f766af615a69d9d87bb99c6d6bb2a508a95ad099c61bc330b2bfe",
+      "eligible": true
+    },
+    {
+      "race_id": "202608050201",
+      "date": "2026-11-08",
+      "runners": 14,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "b174e9407f5ce49af84d8916cc36e2cdd6476e49b815a3a0a82fafbfd35e2880",
+      "eligible": true
+    },
+    {
+      "race_id": "202608050202",
+      "date": "2026-11-08",
+      "runners": 13,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 9,
+          "horse_name": "アランチャ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 13,
+          "horse_name": "パロディ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "b174e9407f5ce49af84d8916cc36e2cdd6476e49b815a3a0a82fafbfd35e2880",
+      "eligible": false
+    },
+    {
+      "race_id": "202608050203",
+      "date": "2026-11-08",
+      "runners": 6,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 5,
+          "horse_name": "ベルウッドイタル",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "b174e9407f5ce49af84d8916cc36e2cdd6476e49b815a3a0a82fafbfd35e2880",
+      "eligible": false
+    },
+    {
+      "race_id": "202608050204",
+      "date": "2026-11-08",
+      "runners": 14,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "b174e9407f5ce49af84d8916cc36e2cdd6476e49b815a3a0a82fafbfd35e2880",
+      "eligible": true
+    },
+    {
+      "race_id": "202608050205",
+      "date": "2026-11-08",
+      "runners": 11,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 5,
+          "horse_name": "ミラクルミナクル",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 10,
+          "horse_name": "テムカラヴァ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "b174e9407f5ce49af84d8916cc36e2cdd6476e49b815a3a0a82fafbfd35e2880",
+      "eligible": false
+    },
+    {
+      "race_id": "202608050206",
+      "date": "2026-11-08",
+      "runners": 18,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 1,
+          "horse_name": "キーサポート",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 3,
+          "horse_name": "スターオブファイア",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 13,
+          "horse_name": "ビップルミナス",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "b174e9407f5ce49af84d8916cc36e2cdd6476e49b815a3a0a82fafbfd35e2880",
+      "eligible": false
+    },
+    {
+      "race_id": "202608050207",
+      "date": "2026-11-08",
+      "runners": 13,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "b174e9407f5ce49af84d8916cc36e2cdd6476e49b815a3a0a82fafbfd35e2880",
+      "eligible": true
+    },
+    {
+      "race_id": "202608050208",
+      "date": "2026-11-08",
+      "runners": 9,
+      "reasons": [
+        "PDF_FIELD_OR_RESULT_REVIEW",
+        "ROSTER_OR_START_STATUS_UNVERIFIED",
+        "FINISH_ORDER_UNVERIFIED"
+      ],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "b174e9407f5ce49af84d8916cc36e2cdd6476e49b815a3a0a82fafbfd35e2880",
+      "eligible": false
+    },
+    {
+      "race_id": "202608050209",
+      "date": "2026-11-08",
+      "runners": 15,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "b174e9407f5ce49af84d8916cc36e2cdd6476e49b815a3a0a82fafbfd35e2880",
+      "eligible": true
+    },
+    {
+      "race_id": "202608050210",
+      "date": "2026-11-08",
+      "runners": 10,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "b174e9407f5ce49af84d8916cc36e2cdd6476e49b815a3a0a82fafbfd35e2880",
+      "eligible": true
+    },
+    {
+      "race_id": "202608050211",
+      "date": "2026-11-08",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "b174e9407f5ce49af84d8916cc36e2cdd6476e49b815a3a0a82fafbfd35e2880",
+      "eligible": true
+    },
+    {
+      "race_id": "202608050212",
+      "date": "2026-11-08",
+      "runners": 18,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "b174e9407f5ce49af84d8916cc36e2cdd6476e49b815a3a0a82fafbfd35e2880",
+      "eligible": true
+    },
+    {
+      "race_id": "202603030301",
+      "date": "2026-11-14",
+      "runners": 15,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 3,
+          "horse_name": "シンクロニシティ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 7,
+          "horse_name": "コスモスピログラフ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "5d751d62becd7e99ea94b274c5070974dd0d21e39c29f1b3f599a6396b74499b",
+      "eligible": false
+    },
+    {
+      "race_id": "202603030302",
+      "date": "2026-11-14",
+      "runners": 16,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 9,
+          "horse_name": "ムーンパッセ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "5d751d62becd7e99ea94b274c5070974dd0d21e39c29f1b3f599a6396b74499b",
+      "eligible": false
+    },
+    {
+      "race_id": "202603030303",
+      "date": "2026-11-14",
+      "runners": 16,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 10,
+          "horse_name": "バックトゥザスター",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 14,
+          "horse_name": "タケル",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 15,
+          "horse_name": "ミスターキリシマ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "5d751d62becd7e99ea94b274c5070974dd0d21e39c29f1b3f599a6396b74499b",
+      "eligible": false
+    },
+    {
+      "race_id": "202603030304",
+      "date": "2026-11-14",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "5d751d62becd7e99ea94b274c5070974dd0d21e39c29f1b3f599a6396b74499b",
+      "eligible": true
+    },
+    {
+      "race_id": "202603030305",
+      "date": "2026-11-14",
+      "runners": 16,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 3,
+          "horse_name": "レーヴドプレミア",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 4,
+          "horse_name": "ツェアシュテーラー",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 7,
+          "horse_name": "ホットイッツユー",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 8,
+          "horse_name": "グラスクインビー",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 10,
+          "horse_name": "ライトパル",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 11,
+          "horse_name": "ラブパンダ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 15,
+          "horse_name": "ヨナグバラード",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "5d751d62becd7e99ea94b274c5070974dd0d21e39c29f1b3f599a6396b74499b",
+      "eligible": false
+    },
+    {
+      "race_id": "202603030306",
+      "date": "2026-11-14",
+      "runners": 15,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 6,
+          "jockey_name": "大久保友雅ミ"
+        },
+        {
+          "horse_number": 13,
+          "jockey_name": "島克駿フ"
+        }
+      ],
+      "official_result_sha256": "5d751d62becd7e99ea94b274c5070974dd0d21e39c29f1b3f599a6396b74499b",
+      "eligible": true
+    },
+    {
+      "race_id": "202603030307",
+      "date": "2026-11-14",
+      "runners": 15,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "5d751d62becd7e99ea94b274c5070974dd0d21e39c29f1b3f599a6396b74499b",
+      "eligible": true
+    },
+    {
+      "race_id": "202603030308",
+      "date": "2026-11-14",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "5d751d62becd7e99ea94b274c5070974dd0d21e39c29f1b3f599a6396b74499b",
+      "eligible": true
+    },
+    {
+      "race_id": "202603030309",
+      "date": "2026-11-14",
+      "runners": 15,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "5d751d62becd7e99ea94b274c5070974dd0d21e39c29f1b3f599a6396b74499b",
+      "eligible": true
+    },
+    {
+      "race_id": "202603030310",
+      "date": "2026-11-14",
+      "runners": 15,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "5d751d62becd7e99ea94b274c5070974dd0d21e39c29f1b3f599a6396b74499b",
+      "eligible": true
+    },
+    {
+      "race_id": "202603030311",
+      "date": "2026-11-14",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "5d751d62becd7e99ea94b274c5070974dd0d21e39c29f1b3f599a6396b74499b",
+      "eligible": true
+    },
+    {
+      "race_id": "202603030312",
+      "date": "2026-11-14",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "5d751d62becd7e99ea94b274c5070974dd0d21e39c29f1b3f599a6396b74499b",
+      "eligible": true
+    },
+    {
+      "race_id": "202605050301",
+      "date": "2026-11-14",
+      "runners": 14,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "b7dc84de4cc904070d2247214f0754a69f0e09ccd37e40479fb57de12caa54b3",
+      "eligible": true
+    },
+    {
+      "race_id": "202605050302",
+      "date": "2026-11-14",
+      "runners": 18,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 1,
+          "horse_name": "デスタンドレ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 6,
+          "horse_name": "プラティナライヴァ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 13,
+          "horse_name": "マハルキタ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "b7dc84de4cc904070d2247214f0754a69f0e09ccd37e40479fb57de12caa54b3",
+      "eligible": false
+    },
+    {
+      "race_id": "202605050303",
+      "date": "2026-11-14",
+      "runners": 14,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 8,
+          "horse_name": "マーゴットヴィム",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 13,
+          "horse_name": "ブラボーツー",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "b7dc84de4cc904070d2247214f0754a69f0e09ccd37e40479fb57de12caa54b3",
+      "eligible": false
+    },
+    {
+      "race_id": "202605050304",
+      "date": "2026-11-14",
+      "runners": 12,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "b7dc84de4cc904070d2247214f0754a69f0e09ccd37e40479fb57de12caa54b3",
+      "eligible": true
+    },
+    {
+      "race_id": "202605050305",
+      "date": "2026-11-14",
+      "runners": 10,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 5,
+          "horse_name": "スターホッピング",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 7,
+          "horse_name": "ヒカレダイヤモンド",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 10,
+          "horse_name": "ソフロニティス",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "b7dc84de4cc904070d2247214f0754a69f0e09ccd37e40479fb57de12caa54b3",
+      "eligible": false
+    },
+    {
+      "race_id": "202605050306",
+      "date": "2026-11-14",
+      "runners": 15,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 3,
+          "horse_name": "ルビーアテナ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 7,
+          "horse_name": "フレンドクール",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 9,
+          "horse_name": "クレイン",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 10,
+          "horse_name": "ディルッソ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "b7dc84de4cc904070d2247214f0754a69f0e09ccd37e40479fb57de12caa54b3",
+      "eligible": false
+    },
+    {
+      "race_id": "202605050307",
+      "date": "2026-11-14",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "b7dc84de4cc904070d2247214f0754a69f0e09ccd37e40479fb57de12caa54b3",
+      "eligible": true
+    },
+    {
+      "race_id": "202605050308",
+      "date": "2026-11-14",
+      "runners": 13,
+      "reasons": [
+        "OBSTACLE_OR_UNVERIFIED_SURFACE"
+      ],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "b7dc84de4cc904070d2247214f0754a69f0e09ccd37e40479fb57de12caa54b3",
+      "eligible": false
+    },
+    {
+      "race_id": "202605050309",
+      "date": "2026-11-14",
+      "runners": 14,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "b7dc84de4cc904070d2247214f0754a69f0e09ccd37e40479fb57de12caa54b3",
+      "eligible": true
+    },
+    {
+      "race_id": "202605050310",
+      "date": "2026-11-14",
+      "runners": 17,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "b7dc84de4cc904070d2247214f0754a69f0e09ccd37e40479fb57de12caa54b3",
+      "eligible": true
+    },
+    {
+      "race_id": "202605050311",
+      "date": "2026-11-14",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "b7dc84de4cc904070d2247214f0754a69f0e09ccd37e40479fb57de12caa54b3",
+      "eligible": true
+    },
+    {
+      "race_id": "202605050312",
+      "date": "2026-11-14",
+      "runners": 12,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "b7dc84de4cc904070d2247214f0754a69f0e09ccd37e40479fb57de12caa54b3",
+      "eligible": true
+    },
+    {
+      "race_id": "202608050301",
+      "date": "2026-11-14",
+      "runners": 13,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 3,
+          "horse_name": "クリコリンダ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 5,
+          "horse_name": "ウルスス",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 6,
+          "horse_name": "マスターピース",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 8,
+          "horse_name": "ルナヴェリタス",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 12,
+          "horse_name": "テムルヴァン",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "aaf79bd97cf25f42e959312107d426146235b35f63e4b335072c72e083246fa7",
+      "eligible": false
+    },
+    {
+      "race_id": "202608050302",
+      "date": "2026-11-14",
+      "runners": 13,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 1,
+          "horse_name": "スナークゴーギャン",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 3,
+          "horse_name": "サンフォルティス",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 6,
+          "horse_name": "アランチャ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 13,
+          "horse_name": "ハイウェイワン",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "aaf79bd97cf25f42e959312107d426146235b35f63e4b335072c72e083246fa7",
+      "eligible": false
+    },
+    {
+      "race_id": "202608050303",
+      "date": "2026-11-14",
+      "runners": 14,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 7,
+          "horse_name": "ルシエルノーブル",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 10,
+          "horse_name": "アンベリール",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "aaf79bd97cf25f42e959312107d426146235b35f63e4b335072c72e083246fa7",
+      "eligible": false
+    },
+    {
+      "race_id": "202608050304",
+      "date": "2026-11-14",
+      "runners": 13,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 6,
+          "horse_name": "トゥーリ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 12,
+          "horse_name": "マンハッタンモーン",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "aaf79bd97cf25f42e959312107d426146235b35f63e4b335072c72e083246fa7",
+      "eligible": false
+    },
+    {
+      "race_id": "202608050305",
+      "date": "2026-11-14",
+      "runners": 11,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 10,
+          "horse_name": "ソブリオ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "aaf79bd97cf25f42e959312107d426146235b35f63e4b335072c72e083246fa7",
+      "eligible": false
+    },
+    {
+      "race_id": "202608050306",
+      "date": "2026-11-14",
+      "runners": 16,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 2,
+          "horse_name": "アディエル",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 6,
+          "horse_name": "トゥルーモーメント",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 7,
+          "horse_name": "ヘクラ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 8,
+          "horse_name": "センターフォールド",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 9,
+          "horse_name": "スノーグロウ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 12,
+          "horse_name": "バケットリズム",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 15,
+          "horse_name": "ハナマンカイ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "aaf79bd97cf25f42e959312107d426146235b35f63e4b335072c72e083246fa7",
+      "eligible": false
+    },
+    {
+      "race_id": "202608050307",
+      "date": "2026-11-14",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "aaf79bd97cf25f42e959312107d426146235b35f63e4b335072c72e083246fa7",
+      "eligible": true
+    },
+    {
+      "race_id": "202608050308",
+      "date": "2026-11-14",
+      "runners": 8,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "aaf79bd97cf25f42e959312107d426146235b35f63e4b335072c72e083246fa7",
+      "eligible": true
+    },
+    {
+      "race_id": "202608050309",
+      "date": "2026-11-14",
+      "runners": 10,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "aaf79bd97cf25f42e959312107d426146235b35f63e4b335072c72e083246fa7",
+      "eligible": true
+    },
+    {
+      "race_id": "202608050310",
+      "date": "2026-11-14",
+      "runners": 14,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "aaf79bd97cf25f42e959312107d426146235b35f63e4b335072c72e083246fa7",
+      "eligible": true
+    },
+    {
+      "race_id": "202608050311",
+      "date": "2026-11-14",
+      "runners": 13,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "aaf79bd97cf25f42e959312107d426146235b35f63e4b335072c72e083246fa7",
+      "eligible": true
+    },
+    {
+      "race_id": "202608050312",
+      "date": "2026-11-14",
+      "runners": 17,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "aaf79bd97cf25f42e959312107d426146235b35f63e4b335072c72e083246fa7",
+      "eligible": true
+    },
+    {
+      "race_id": "202603030401",
+      "date": "2026-11-15",
+      "runners": 16,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 15,
+          "horse_name": "ラブジェンヌ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "eebec2839524f3905463208c6e7f3ee1b7fca5c241ccbd08858dc345216b3029",
+      "eligible": false
+    },
+    {
+      "race_id": "202603030402",
+      "date": "2026-11-15",
+      "runners": 16,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 5,
+          "horse_name": "サンオブシディアン",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 8,
+          "jockey_name": "◇小林美駒7"
+        }
+      ],
+      "official_result_sha256": "eebec2839524f3905463208c6e7f3ee1b7fca5c241ccbd08858dc345216b3029",
+      "eligible": false
+    },
+    {
+      "race_id": "202603030403",
+      "date": "2026-11-15",
+      "runners": 15,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "eebec2839524f3905463208c6e7f3ee1b7fca5c241ccbd08858dc345216b3029",
+      "eligible": true
+    },
+    {
+      "race_id": "202603030404",
+      "date": "2026-11-15",
+      "runners": 12,
+      "reasons": [
+        "OBSTACLE_OR_UNVERIFIED_SURFACE"
+      ],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "eebec2839524f3905463208c6e7f3ee1b7fca5c241ccbd08858dc345216b3029",
+      "eligible": false
+    },
+    {
+      "race_id": "202603030405",
+      "date": "2026-11-15",
+      "runners": 9,
+      "reasons": [
+        "OBSTACLE_OR_UNVERIFIED_SURFACE"
+      ],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "eebec2839524f3905463208c6e7f3ee1b7fca5c241ccbd08858dc345216b3029",
+      "eligible": false
+    },
+    {
+      "race_id": "202603030406",
+      "date": "2026-11-15",
+      "runners": 10,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 1,
+          "horse_name": "アオゾラツネミ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 2,
+          "horse_name": "ミルトサクセス",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 3,
+          "horse_name": "コーズダンサー",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 4,
+          "horse_name": "ストライクアロー",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 5,
+          "horse_name": "モッキンバード",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 6,
+          "horse_name": "ロックフォール",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 8,
+          "horse_name": "グラスアステール",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 9,
+          "horse_name": "シャルロットノエル",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 10,
+          "horse_name": "エクセルウィザード",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "eebec2839524f3905463208c6e7f3ee1b7fca5c241ccbd08858dc345216b3029",
+      "eligible": false
+    },
+    {
+      "race_id": "202603030407",
+      "date": "2026-11-15",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "eebec2839524f3905463208c6e7f3ee1b7fca5c241ccbd08858dc345216b3029",
+      "eligible": true
+    },
+    {
+      "race_id": "202603030408",
+      "date": "2026-11-15",
+      "runners": 15,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "eebec2839524f3905463208c6e7f3ee1b7fca5c241ccbd08858dc345216b3029",
+      "eligible": true
+    },
+    {
+      "race_id": "202603030409",
+      "date": "2026-11-15",
+      "runners": 12,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "eebec2839524f3905463208c6e7f3ee1b7fca5c241ccbd08858dc345216b3029",
+      "eligible": true
+    },
+    {
+      "race_id": "202603030410",
+      "date": "2026-11-15",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "eebec2839524f3905463208c6e7f3ee1b7fca5c241ccbd08858dc345216b3029",
+      "eligible": true
+    },
+    {
+      "race_id": "202603030411",
+      "date": "2026-11-15",
+      "runners": 15,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "eebec2839524f3905463208c6e7f3ee1b7fca5c241ccbd08858dc345216b3029",
+      "eligible": true
+    },
+    {
+      "race_id": "202603030412",
+      "date": "2026-11-15",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "eebec2839524f3905463208c6e7f3ee1b7fca5c241ccbd08858dc345216b3029",
+      "eligible": true
+    },
+    {
+      "race_id": "202605050401",
+      "date": "2026-11-15",
+      "runners": 16,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 3,
+          "horse_name": "コスモツクヨミ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 5,
+          "horse_name": "ヤマタケゲジオー",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 15,
+          "horse_name": "トラストヨシノブ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "2c01a15a8676bb1dd55abfb0480e32badd8a5b27714384a8f0be1b6057c1e1c8",
+      "eligible": false
+    },
+    {
+      "race_id": "202605050402",
+      "date": "2026-11-15",
+      "runners": 17,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 5,
+          "horse_name": "フォルミナンテ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 6,
+          "horse_name": "サターンテソーロ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 16,
+          "horse_name": "ヴィルアペックス",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "2c01a15a8676bb1dd55abfb0480e32badd8a5b27714384a8f0be1b6057c1e1c8",
+      "eligible": false
+    },
+    {
+      "race_id": "202605050403",
+      "date": "2026-11-15",
+      "runners": 16,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 1,
+          "horse_name": "ファナウ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 7,
+          "horse_name": "パーシビア",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 10,
+          "horse_name": "ナンヨーカラフル",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "2c01a15a8676bb1dd55abfb0480e32badd8a5b27714384a8f0be1b6057c1e1c8",
+      "eligible": false
+    },
+    {
+      "race_id": "202605050404",
+      "date": "2026-11-15",
+      "runners": 12,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 1,
+          "horse_name": "パテアル",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 2,
+          "horse_name": "ニシノイブシギン",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 5,
+          "horse_name": "レイビエント",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 6,
+          "horse_name": "ルロックルノユメ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 7,
+          "horse_name": "ニシノカゲボウシ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 8,
+          "horse_name": "ドラゴンスマイル",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 9,
+          "horse_name": "イチロケンソウ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "2c01a15a8676bb1dd55abfb0480e32badd8a5b27714384a8f0be1b6057c1e1c8",
+      "eligible": false
+    },
+    {
+      "race_id": "202605050405",
+      "date": "2026-11-15",
+      "runners": 10,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 4,
+          "horse_name": "ティルト",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 6,
+          "horse_name": "ノーブルターゲット",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 7,
+          "horse_name": "グランツルッカ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 9,
+          "horse_name": "コルシカ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "2c01a15a8676bb1dd55abfb0480e32badd8a5b27714384a8f0be1b6057c1e1c8",
+      "eligible": false
+    },
+    {
+      "race_id": "202605050406",
+      "date": "2026-11-15",
+      "runners": 16,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 8,
+          "horse_name": "サトノカイロス",
+          "birth_year": 2022,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "2c01a15a8676bb1dd55abfb0480e32badd8a5b27714384a8f0be1b6057c1e1c8",
+      "eligible": false
+    },
+    {
+      "race_id": "202605050407",
+      "date": "2026-11-15",
+      "runners": 14,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "2c01a15a8676bb1dd55abfb0480e32badd8a5b27714384a8f0be1b6057c1e1c8",
+      "eligible": true
+    },
+    {
+      "race_id": "202605050408",
+      "date": "2026-11-15",
+      "runners": 12,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "2c01a15a8676bb1dd55abfb0480e32badd8a5b27714384a8f0be1b6057c1e1c8",
+      "eligible": true
+    },
+    {
+      "race_id": "202605050409",
+      "date": "2026-11-15",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "2c01a15a8676bb1dd55abfb0480e32badd8a5b27714384a8f0be1b6057c1e1c8",
+      "eligible": true
+    },
+    {
+      "race_id": "202605050410",
+      "date": "2026-11-15",
+      "runners": 11,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "2c01a15a8676bb1dd55abfb0480e32badd8a5b27714384a8f0be1b6057c1e1c8",
+      "eligible": true
+    },
+    {
+      "race_id": "202605050411",
+      "date": "2026-11-15",
+      "runners": 18,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 9,
+          "jockey_name": "木幡巧也タ"
+        },
+        {
+          "horse_number": 16,
+          "jockey_name": "岩田康誠ロ"
+        }
+      ],
+      "official_result_sha256": "2c01a15a8676bb1dd55abfb0480e32badd8a5b27714384a8f0be1b6057c1e1c8",
+      "eligible": true
+    },
+    {
+      "race_id": "202605050412",
+      "date": "2026-11-15",
+      "runners": 18,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "2c01a15a8676bb1dd55abfb0480e32badd8a5b27714384a8f0be1b6057c1e1c8",
+      "eligible": true
+    },
+    {
+      "race_id": "202608050401",
+      "date": "2026-11-15",
+      "runners": 9,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 2,
+          "horse_name": "ケーリュケイオン",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 7,
+          "horse_name": "アラパリパリョー",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "3264bbed38a74ce56db57183fe2d1cc85dc0cfb2a6dc0f92b9ca9758cc402e36",
+      "eligible": false
+    },
+    {
+      "race_id": "202608050402",
+      "date": "2026-11-15",
+      "runners": 12,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 3,
+          "horse_name": "ディスクレタメンテ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "3264bbed38a74ce56db57183fe2d1cc85dc0cfb2a6dc0f92b9ca9758cc402e36",
+      "eligible": false
+    },
+    {
+      "race_id": "202608050403",
+      "date": "2026-11-15",
+      "runners": 10,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "3264bbed38a74ce56db57183fe2d1cc85dc0cfb2a6dc0f92b9ca9758cc402e36",
+      "eligible": true
+    },
+    {
+      "race_id": "202608050404",
+      "date": "2026-11-15",
+      "runners": 16,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 2,
+          "horse_name": "アリエスアルバ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 4,
+          "horse_name": "デルマヨシノ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 9,
+          "horse_name": "アマル",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 12,
+          "horse_name": "ユーキャンダンス",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 15,
+          "horse_name": "モズノンノン",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 16,
+          "horse_name": "スターペスアサミ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "3264bbed38a74ce56db57183fe2d1cc85dc0cfb2a6dc0f92b9ca9758cc402e36",
+      "eligible": false
+    },
+    {
+      "race_id": "202608050405",
+      "date": "2026-11-15",
+      "runners": 18,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 4,
+          "horse_name": "コスモエルバイト",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 9,
+          "horse_name": "スマートソラーレ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 17,
+          "horse_name": "クリノアペイロン",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "3264bbed38a74ce56db57183fe2d1cc85dc0cfb2a6dc0f92b9ca9758cc402e36",
+      "eligible": false
+    },
+    {
+      "race_id": "202608050406",
+      "date": "2026-11-15",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "3264bbed38a74ce56db57183fe2d1cc85dc0cfb2a6dc0f92b9ca9758cc402e36",
+      "eligible": true
+    },
+    {
+      "race_id": "202608050407",
+      "date": "2026-11-15",
+      "runners": 18,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "3264bbed38a74ce56db57183fe2d1cc85dc0cfb2a6dc0f92b9ca9758cc402e36",
+      "eligible": true
+    },
+    {
+      "race_id": "202608050408",
+      "date": "2026-11-15",
+      "runners": 9,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "3264bbed38a74ce56db57183fe2d1cc85dc0cfb2a6dc0f92b9ca9758cc402e36",
+      "eligible": true
+    },
+    {
+      "race_id": "202608050409",
+      "date": "2026-11-15",
+      "runners": 9,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "3264bbed38a74ce56db57183fe2d1cc85dc0cfb2a6dc0f92b9ca9758cc402e36",
+      "eligible": true
+    },
+    {
+      "race_id": "202608050410",
+      "date": "2026-11-15",
+      "runners": 10,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "3264bbed38a74ce56db57183fe2d1cc85dc0cfb2a6dc0f92b9ca9758cc402e36",
+      "eligible": true
+    },
+    {
+      "race_id": "202608050411",
+      "date": "2026-11-15",
+      "runners": 18,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "3264bbed38a74ce56db57183fe2d1cc85dc0cfb2a6dc0f92b9ca9758cc402e36",
+      "eligible": true
+    },
+    {
+      "race_id": "202608050412",
+      "date": "2026-11-15",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "3264bbed38a74ce56db57183fe2d1cc85dc0cfb2a6dc0f92b9ca9758cc402e36",
+      "eligible": true
+    },
+    {
+      "race_id": "202603030501",
+      "date": "2026-11-21",
+      "runners": 15,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 3,
+          "horse_name": "セイウンラミエル",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "4b608f7992b8823472e9191cff5b5a8390087ac702ebaeeca19553ca3af46857",
+      "eligible": false
+    },
+    {
+      "race_id": "202603030502",
+      "date": "2026-11-21",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "4b608f7992b8823472e9191cff5b5a8390087ac702ebaeeca19553ca3af46857",
+      "eligible": true
+    },
+    {
+      "race_id": "202603030503",
+      "date": "2026-11-21",
+      "runners": 15,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 13,
+          "horse_name": "エコロガルディア",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "4b608f7992b8823472e9191cff5b5a8390087ac702ebaeeca19553ca3af46857",
+      "eligible": false
+    },
+    {
+      "race_id": "202603030504",
+      "date": "2026-11-21",
+      "runners": 13,
+      "reasons": [
+        "OBSTACLE_OR_UNVERIFIED_SURFACE"
+      ],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "4b608f7992b8823472e9191cff5b5a8390087ac702ebaeeca19553ca3af46857",
+      "eligible": false
+    },
+    {
+      "race_id": "202603030505",
+      "date": "2026-11-21",
+      "runners": 13,
+      "reasons": [
+        "OBSTACLE_OR_UNVERIFIED_SURFACE"
+      ],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "4b608f7992b8823472e9191cff5b5a8390087ac702ebaeeca19553ca3af46857",
+      "eligible": false
+    },
+    {
+      "race_id": "202603030506",
+      "date": "2026-11-21",
+      "runners": 15,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "4b608f7992b8823472e9191cff5b5a8390087ac702ebaeeca19553ca3af46857",
+      "eligible": true
+    },
+    {
+      "race_id": "202603030507",
+      "date": "2026-11-21",
+      "runners": 16,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 11,
+          "horse_name": "キタノクラウド",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "4b608f7992b8823472e9191cff5b5a8390087ac702ebaeeca19553ca3af46857",
+      "eligible": false
+    },
+    {
+      "race_id": "202603030508",
+      "date": "2026-11-21",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "4b608f7992b8823472e9191cff5b5a8390087ac702ebaeeca19553ca3af46857",
+      "eligible": true
+    },
+    {
+      "race_id": "202603030509",
+      "date": "2026-11-21",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "4b608f7992b8823472e9191cff5b5a8390087ac702ebaeeca19553ca3af46857",
+      "eligible": true
+    },
+    {
+      "race_id": "202603030510",
+      "date": "2026-11-21",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "4b608f7992b8823472e9191cff5b5a8390087ac702ebaeeca19553ca3af46857",
+      "eligible": true
+    },
+    {
+      "race_id": "202603030511",
+      "date": "2026-11-21",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "4b608f7992b8823472e9191cff5b5a8390087ac702ebaeeca19553ca3af46857",
+      "eligible": true
+    },
+    {
+      "race_id": "202603030512",
+      "date": "2026-11-21",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "4b608f7992b8823472e9191cff5b5a8390087ac702ebaeeca19553ca3af46857",
+      "eligible": true
+    },
+    {
+      "race_id": "202608050501",
+      "date": "2026-11-21",
+      "runners": 15,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 5,
+          "horse_name": "サメーダン",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 8,
+          "horse_name": "クリコリンダ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 3,
+          "jockey_name": "M.バルザローナ"
+        }
+      ],
+      "official_result_sha256": "3f58bf9b7e404133a60d31d7cfcb1f14eb4c1d2b7d682fdde75d95b7a5eaae87",
+      "eligible": false
+    },
+    {
+      "race_id": "202608050502",
+      "date": "2026-11-21",
+      "runners": 13,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 5,
+          "horse_name": "アメリカンノヴァ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 10,
+          "horse_name": "チャンピオンリング",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 11,
+          "horse_name": "タガノスパーク",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 13,
+          "horse_name": "ロゼブレイズ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 5,
+          "jockey_name": "J.モレイラ"
+        }
+      ],
+      "official_result_sha256": "3f58bf9b7e404133a60d31d7cfcb1f14eb4c1d2b7d682fdde75d95b7a5eaae87",
+      "eligible": false
+    },
+    {
+      "race_id": "202608050503",
+      "date": "2026-11-21",
+      "runners": 18,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 15,
+          "jockey_name": "J.モレイラ"
+        }
+      ],
+      "official_result_sha256": "3f58bf9b7e404133a60d31d7cfcb1f14eb4c1d2b7d682fdde75d95b7a5eaae87",
+      "eligible": true
+    },
+    {
+      "race_id": "202608050504",
+      "date": "2026-11-21",
+      "runners": 12,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 6,
+          "jockey_name": "J.モレイラ"
+        }
+      ],
+      "official_result_sha256": "3f58bf9b7e404133a60d31d7cfcb1f14eb4c1d2b7d682fdde75d95b7a5eaae87",
+      "eligible": true
+    },
+    {
+      "race_id": "202608050505",
+      "date": "2026-11-21",
+      "runners": 16,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 1,
+          "horse_name": "ゼットブリーズ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 4,
+          "horse_name": "ショウナンサマリー",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 8,
+          "horse_name": "ペプチドヘドウィグ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 9,
+          "horse_name": "オースミエターナ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 16,
+          "jockey_name": "M.バルザローナ"
+        }
+      ],
+      "official_result_sha256": "3f58bf9b7e404133a60d31d7cfcb1f14eb4c1d2b7d682fdde75d95b7a5eaae87",
+      "eligible": false
+    },
+    {
+      "race_id": "202608050506",
+      "date": "2026-11-21",
+      "runners": 7,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 1,
+          "horse_name": "サンダージョー",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 2,
+          "horse_name": "ジェルモーリオ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 3,
+          "horse_name": "コパノハーバード",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 4,
+          "horse_name": "オートドライブ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 5,
+          "horse_name": "セレクトルビー",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 6,
+          "horse_name": "ファルディルーチェ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "3f58bf9b7e404133a60d31d7cfcb1f14eb4c1d2b7d682fdde75d95b7a5eaae87",
+      "eligible": false
+    },
+    {
+      "race_id": "202608050507",
+      "date": "2026-11-21",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 2,
+          "jockey_name": "池添謙一タ"
+        },
+        {
+          "horse_number": 3,
+          "jockey_name": "J.モレイラ"
+        },
+        {
+          "horse_number": 4,
+          "jockey_name": "M.バルザローナ"
+        }
+      ],
+      "official_result_sha256": "3f58bf9b7e404133a60d31d7cfcb1f14eb4c1d2b7d682fdde75d95b7a5eaae87",
+      "eligible": true
+    },
+    {
+      "race_id": "202608050508",
+      "date": "2026-11-21",
+      "runners": 15,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 13,
+          "jockey_name": "J.モレイラ"
+        }
+      ],
+      "official_result_sha256": "3f58bf9b7e404133a60d31d7cfcb1f14eb4c1d2b7d682fdde75d95b7a5eaae87",
+      "eligible": true
+    },
+    {
+      "race_id": "202608050509",
+      "date": "2026-11-21",
+      "runners": 8,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 6,
+          "jockey_name": "M.バルザローナ"
+        }
+      ],
+      "official_result_sha256": "3f58bf9b7e404133a60d31d7cfcb1f14eb4c1d2b7d682fdde75d95b7a5eaae87",
+      "eligible": true
+    },
+    {
+      "race_id": "202608050510",
+      "date": "2026-11-21",
+      "runners": 15,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 6,
+          "jockey_name": "M.バルザローナ"
+        },
+        {
+          "horse_number": 15,
+          "jockey_name": "J.モレイラ"
+        }
+      ],
+      "official_result_sha256": "3f58bf9b7e404133a60d31d7cfcb1f14eb4c1d2b7d682fdde75d95b7a5eaae87",
+      "eligible": true
+    },
+    {
+      "race_id": "202608050511",
+      "date": "2026-11-21",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 4,
+          "jockey_name": "M.バルザローナ"
+        }
+      ],
+      "official_result_sha256": "3f58bf9b7e404133a60d31d7cfcb1f14eb4c1d2b7d682fdde75d95b7a5eaae87",
+      "eligible": true
+    },
+    {
+      "race_id": "202608050512",
+      "date": "2026-11-21",
+      "runners": 13,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 9,
+          "horse_name": "ステイクラッシー",
+          "birth_year": 2022,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 9,
+          "jockey_name": "細川智史"
+        },
+        {
+          "horse_number": 10,
+          "jockey_name": "J.モレイラ"
+        }
+      ],
+      "official_result_sha256": "3f58bf9b7e404133a60d31d7cfcb1f14eb4c1d2b7d682fdde75d95b7a5eaae87",
+      "eligible": false
+    },
+    {
+      "race_id": "202605050501",
+      "date": "2026-11-22",
+      "runners": 16,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 13,
+          "horse_name": "ゲンバウマ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 15,
+          "horse_name": "ウォークレイズ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 16,
+          "horse_name": "アンヴォルトワ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "5d34871a68c37161054b6063bd80ec5670e4e5d94db6324188887d9650436d84",
+      "eligible": false
+    },
+    {
+      "race_id": "202605050502",
+      "date": "2026-11-22",
+      "runners": 13,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 1,
+          "horse_name": "コスモディプロマ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 2,
+          "horse_name": "スターホッピング",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "5d34871a68c37161054b6063bd80ec5670e4e5d94db6324188887d9650436d84",
+      "eligible": false
+    },
+    {
+      "race_id": "202605050503",
+      "date": "2026-11-22",
+      "runners": 18,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 3,
+          "horse_name": "ニャンコ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "5d34871a68c37161054b6063bd80ec5670e4e5d94db6324188887d9650436d84",
+      "eligible": false
+    },
+    {
+      "race_id": "202605050504",
+      "date": "2026-11-22",
+      "runners": 12,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 1,
+          "horse_name": "キラーループ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 2,
+          "horse_name": "マイネルマートル",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 6,
+          "horse_name": "オペラリリカ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 8,
+          "horse_name": "トラベルメモリーズ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 9,
+          "horse_name": "ドンクベーラ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 10,
+          "horse_name": "ダノンブレイズ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "5d34871a68c37161054b6063bd80ec5670e4e5d94db6324188887d9650436d84",
+      "eligible": false
+    },
+    {
+      "race_id": "202605050505",
+      "date": "2026-11-22",
+      "runners": 12,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "5d34871a68c37161054b6063bd80ec5670e4e5d94db6324188887d9650436d84",
+      "eligible": true
+    },
+    {
+      "race_id": "202605050506",
+      "date": "2026-11-22",
+      "runners": 16,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 4,
+          "horse_name": "フェザリー",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 6,
+          "horse_name": "ユメユメ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 8,
+          "horse_name": "ワンダーシズク",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 10,
+          "horse_name": "ハルマン",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 16,
+          "horse_name": "ユイノガルベス",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "5d34871a68c37161054b6063bd80ec5670e4e5d94db6324188887d9650436d84",
+      "eligible": false
+    },
+    {
+      "race_id": "202605050507",
+      "date": "2026-11-22",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "5d34871a68c37161054b6063bd80ec5670e4e5d94db6324188887d9650436d84",
+      "eligible": true
+    },
+    {
+      "race_id": "202605050508",
+      "date": "2026-11-22",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "5d34871a68c37161054b6063bd80ec5670e4e5d94db6324188887d9650436d84",
+      "eligible": true
+    },
+    {
+      "race_id": "202605050509",
+      "date": "2026-11-22",
+      "runners": 9,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "5d34871a68c37161054b6063bd80ec5670e4e5d94db6324188887d9650436d84",
+      "eligible": true
+    },
+    {
+      "race_id": "202605050510",
+      "date": "2026-11-22",
+      "runners": 15,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "5d34871a68c37161054b6063bd80ec5670e4e5d94db6324188887d9650436d84",
+      "eligible": true
+    },
+    {
+      "race_id": "202605050511",
+      "date": "2026-11-22",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "5d34871a68c37161054b6063bd80ec5670e4e5d94db6324188887d9650436d84",
+      "eligible": true
+    },
+    {
+      "race_id": "202605050512",
+      "date": "2026-11-22",
+      "runners": 16,
+      "reasons": [
+        "PDF_FIELD_OR_RESULT_REVIEW",
+        "ROSTER_OR_START_STATUS_UNVERIFIED",
+        "FINISH_ORDER_UNVERIFIED"
+      ],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "5d34871a68c37161054b6063bd80ec5670e4e5d94db6324188887d9650436d84",
+      "eligible": false
+    },
+    {
+      "race_id": "202608050601",
+      "date": "2026-11-22",
+      "runners": 12,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 4,
+          "horse_name": "ヒガンバナ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 9,
+          "horse_name": "アディエル",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 12,
+          "horse_name": "バンブトンウーノ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 5,
+          "jockey_name": "田口貫太タ"
+        }
+      ],
+      "official_result_sha256": "92923cd158e0a28dce51aaae0a934e33cc8ca69d0788150badf3bbfeee6aa477",
+      "eligible": false
+    },
+    {
+      "race_id": "202608050602",
+      "date": "2026-11-22",
+      "runners": 13,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 7,
+          "horse_name": "カレラ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 8,
+          "horse_name": "スターオブファイア",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 9,
+          "horse_name": "パロディ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 11,
+          "horse_name": "ドリームハロウ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 12,
+          "horse_name": "ブランル",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "92923cd158e0a28dce51aaae0a934e33cc8ca69d0788150badf3bbfeee6aa477",
+      "eligible": false
+    },
+    {
+      "race_id": "202608050603",
+      "date": "2026-11-22",
+      "runners": 9,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "92923cd158e0a28dce51aaae0a934e33cc8ca69d0788150badf3bbfeee6aa477",
+      "eligible": true
+    },
+    {
+      "race_id": "202608050604",
+      "date": "2026-11-22",
+      "runners": 10,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 9,
+          "horse_name": "ショーヴェントス",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 10,
+          "horse_name": "ジルドール",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 5,
+          "jockey_name": "M.バルザローナ"
+        }
+      ],
+      "official_result_sha256": "92923cd158e0a28dce51aaae0a934e33cc8ca69d0788150badf3bbfeee6aa477",
+      "eligible": false
+    },
+    {
+      "race_id": "202608050605",
+      "date": "2026-11-22",
+      "runners": 12,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 6,
+          "horse_name": "サフランローブ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 11,
+          "horse_name": "サトノセブンス",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 10,
+          "jockey_name": "M.バルザローナ"
+        }
+      ],
+      "official_result_sha256": "92923cd158e0a28dce51aaae0a934e33cc8ca69d0788150badf3bbfeee6aa477",
+      "eligible": false
+    },
+    {
+      "race_id": "202608050606",
+      "date": "2026-11-22",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "92923cd158e0a28dce51aaae0a934e33cc8ca69d0788150badf3bbfeee6aa477",
+      "eligible": true
+    },
+    {
+      "race_id": "202608050607",
+      "date": "2026-11-22",
+      "runners": 18,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 2,
+          "jockey_name": "J.モレイラ"
+        },
+        {
+          "horse_number": 5,
+          "jockey_name": "M.バルザローナ"
+        }
+      ],
+      "official_result_sha256": "92923cd158e0a28dce51aaae0a934e33cc8ca69d0788150badf3bbfeee6aa477",
+      "eligible": true
+    },
+    {
+      "race_id": "202608050608",
+      "date": "2026-11-22",
+      "runners": 10,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "92923cd158e0a28dce51aaae0a934e33cc8ca69d0788150badf3bbfeee6aa477",
+      "eligible": true
+    },
+    {
+      "race_id": "202608050609",
+      "date": "2026-11-22",
+      "runners": 14,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "92923cd158e0a28dce51aaae0a934e33cc8ca69d0788150badf3bbfeee6aa477",
+      "eligible": true
+    },
+    {
+      "race_id": "202608050610",
+      "date": "2026-11-22",
+      "runners": 14,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "92923cd158e0a28dce51aaae0a934e33cc8ca69d0788150badf3bbfeee6aa477",
+      "eligible": true
+    },
+    {
+      "race_id": "202608050611",
+      "date": "2026-11-22",
+      "runners": 18,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 1,
+          "horse_name": "エルデナリ",
+          "birth_year": 2023,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 18,
+          "horse_name": "(cid:11)オフトレイル",
+          "birth_year": 2021,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 1,
+          "jockey_name": "M.バルザローナ"
+        },
+        {
+          "horse_number": 8,
+          "jockey_name": "J.モレイラ"
+        }
+      ],
+      "official_result_sha256": "92923cd158e0a28dce51aaae0a934e33cc8ca69d0788150badf3bbfeee6aa477",
+      "eligible": false
+    },
+    {
+      "race_id": "202608050612",
+      "date": "2026-11-22",
+      "runners": 13,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 13,
+          "jockey_name": "J.モレイラ"
+        }
+      ],
+      "official_result_sha256": "92923cd158e0a28dce51aaae0a934e33cc8ca69d0788150badf3bbfeee6aa477",
+      "eligible": true
+    },
+    {
+      "race_id": "202603030601",
+      "date": "2026-11-23",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "0ca7ecba51303a7a19ab7726e48d7b49206732d6d051165ddb37e969751bd354",
+      "eligible": true
+    },
+    {
+      "race_id": "202603030602",
+      "date": "2026-11-23",
+      "runners": 15,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "0ca7ecba51303a7a19ab7726e48d7b49206732d6d051165ddb37e969751bd354",
+      "eligible": true
+    },
+    {
+      "race_id": "202603030603",
+      "date": "2026-11-23",
+      "runners": 15,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "0ca7ecba51303a7a19ab7726e48d7b49206732d6d051165ddb37e969751bd354",
+      "eligible": true
+    },
+    {
+      "race_id": "202603030604",
+      "date": "2026-11-23",
+      "runners": 14,
+      "reasons": [
+        "OBSTACLE_OR_UNVERIFIED_SURFACE"
+      ],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "0ca7ecba51303a7a19ab7726e48d7b49206732d6d051165ddb37e969751bd354",
+      "eligible": false
+    },
+    {
+      "race_id": "202603030605",
+      "date": "2026-11-23",
+      "runners": 16,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 1,
+          "horse_name": "ウインエテラデュー",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 2,
+          "horse_name": "ジェットソン",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 3,
+          "horse_name": "ニシノミヤダシ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 4,
+          "horse_name": "エンポリアム",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 6,
+          "horse_name": "コシズ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 11,
+          "horse_name": "スリーグローリー",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 12,
+          "horse_name": "ケイツーロチ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 14,
+          "horse_name": "エリーオオカン",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "0ca7ecba51303a7a19ab7726e48d7b49206732d6d051165ddb37e969751bd354",
+      "eligible": false
+    },
+    {
+      "race_id": "202603030606",
+      "date": "2026-11-23",
+      "runners": 16,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 4,
+          "horse_name": "フレミングフラッグ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "0ca7ecba51303a7a19ab7726e48d7b49206732d6d051165ddb37e969751bd354",
+      "eligible": false
+    },
+    {
+      "race_id": "202603030607",
+      "date": "2026-11-23",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 8,
+          "jockey_name": "中井裕二フ"
+        }
+      ],
+      "official_result_sha256": "0ca7ecba51303a7a19ab7726e48d7b49206732d6d051165ddb37e969751bd354",
+      "eligible": true
+    },
+    {
+      "race_id": "202603030608",
+      "date": "2026-11-23",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "0ca7ecba51303a7a19ab7726e48d7b49206732d6d051165ddb37e969751bd354",
+      "eligible": true
+    },
+    {
+      "race_id": "202603030609",
+      "date": "2026-11-23",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "0ca7ecba51303a7a19ab7726e48d7b49206732d6d051165ddb37e969751bd354",
+      "eligible": true
+    },
+    {
+      "race_id": "202603030610",
+      "date": "2026-11-23",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "0ca7ecba51303a7a19ab7726e48d7b49206732d6d051165ddb37e969751bd354",
+      "eligible": true
+    },
+    {
+      "race_id": "202603030611",
+      "date": "2026-11-23",
+      "runners": 15,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "0ca7ecba51303a7a19ab7726e48d7b49206732d6d051165ddb37e969751bd354",
+      "eligible": true
+    },
+    {
+      "race_id": "202603030612",
+      "date": "2026-11-23",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "0ca7ecba51303a7a19ab7726e48d7b49206732d6d051165ddb37e969751bd354",
+      "eligible": true
+    },
+    {
+      "race_id": "202605050601",
+      "date": "2026-11-23",
+      "runners": 13,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 2,
+          "horse_name": "パラダイムシフト",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 11,
+          "horse_name": "フリューゲルホープ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 4,
+          "jockey_name": "J.モレイラ"
+        }
+      ],
+      "official_result_sha256": "1f9467a0a9b89a7df7b97494e5593817602dd93341caff15a856fc7470c48798",
+      "eligible": false
+    },
+    {
+      "race_id": "202605050602",
+      "date": "2026-11-23",
+      "runners": 17,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 10,
+          "horse_name": "プレシャスローズ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 13,
+          "horse_name": "ショウナンバラモン",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 15,
+          "horse_name": "サウザンボム",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "1f9467a0a9b89a7df7b97494e5593817602dd93341caff15a856fc7470c48798",
+      "eligible": false
+    },
+    {
+      "race_id": "202605050603",
+      "date": "2026-11-23",
+      "runners": 11,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 4,
+          "horse_name": "グランツルッカ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 5,
+          "jockey_name": "J.モレイラ"
+        }
+      ],
+      "official_result_sha256": "1f9467a0a9b89a7df7b97494e5593817602dd93341caff15a856fc7470c48798",
+      "eligible": false
+    },
+    {
+      "race_id": "202605050604",
+      "date": "2026-11-23",
+      "runners": 14,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 1,
+          "horse_name": "ヨナグバラード",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 2,
+          "horse_name": "ショウサンキング",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 6,
+          "horse_name": "ソポティット",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 11,
+          "horse_name": "タカシーズ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 8,
+          "jockey_name": "J.モレイラ"
+        }
+      ],
+      "official_result_sha256": "1f9467a0a9b89a7df7b97494e5593817602dd93341caff15a856fc7470c48798",
+      "eligible": false
+    },
+    {
+      "race_id": "202605050605",
+      "date": "2026-11-23",
+      "runners": 14,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 9,
+          "horse_name": "フルールブランシュ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 13,
+          "horse_name": "シティーテラス",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "1f9467a0a9b89a7df7b97494e5593817602dd93341caff15a856fc7470c48798",
+      "eligible": false
+    },
+    {
+      "race_id": "202605050606",
+      "date": "2026-11-23",
+      "runners": 13,
+      "reasons": [
+        "INCOMPLETE_OFFICIAL_HORSE_ID_COVERAGE"
+      ],
+      "missing_horses": [
+        {
+          "horse_number": 1,
+          "horse_name": "シックスアワーズ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 2,
+          "horse_name": "ポストオピュレンス",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 4,
+          "horse_name": "ブラックパンツァー",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 7,
+          "horse_name": "マリノボヌール",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 9,
+          "horse_name": "カゼノセイレイ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 10,
+          "horse_name": "プリヴィレッジ",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 12,
+          "horse_name": "ジャスパーレビン",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        },
+        {
+          "horse_number": 13,
+          "horse_name": "キタノダンサー",
+          "birth_year": 2024,
+          "reason": "NO_ATTESTED_ID"
+        }
+      ],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "1f9467a0a9b89a7df7b97494e5593817602dd93341caff15a856fc7470c48798",
+      "eligible": false
+    },
+    {
+      "race_id": "202605050607",
+      "date": "2026-11-23",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 14,
+          "jockey_name": "J.モレイラ"
+        }
+      ],
+      "official_result_sha256": "1f9467a0a9b89a7df7b97494e5593817602dd93341caff15a856fc7470c48798",
+      "eligible": true
+    },
+    {
+      "race_id": "202605050608",
+      "date": "2026-11-23",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": "1f9467a0a9b89a7df7b97494e5593817602dd93341caff15a856fc7470c48798",
+      "eligible": true
+    },
+    {
+      "race_id": "202605050609",
+      "date": "2026-11-23",
+      "runners": 12,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 7,
+          "jockey_name": "J.モレイラ"
+        }
+      ],
+      "official_result_sha256": "1f9467a0a9b89a7df7b97494e5593817602dd93341caff15a856fc7470c48798",
+      "eligible": true
+    },
+    {
+      "race_id": "202605050610",
+      "date": "2026-11-23",
+      "runners": 16,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 14,
+          "jockey_name": "J.モレイラ"
+        }
+      ],
+      "official_result_sha256": "1f9467a0a9b89a7df7b97494e5593817602dd93341caff15a856fc7470c48798",
+      "eligible": true
+    },
+    {
+      "race_id": "202605050611",
+      "date": "2026-11-23",
+      "runners": 12,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 5,
+          "jockey_name": "J.モレイラ"
+        }
+      ],
+      "official_result_sha256": "1f9467a0a9b89a7df7b97494e5593817602dd93341caff15a856fc7470c48798",
+      "eligible": true
+    },
+    {
+      "race_id": "202605050612",
+      "date": "2026-11-23",
+      "runners": 18,
+      "reasons": [],
+      "missing_horses": [],
+      "missing_started_jockeys": [
+        {
+          "horse_number": 4,
+          "jockey_name": "J.モレイラ"
+        }
+      ],
+      "official_result_sha256": "1f9467a0a9b89a7df7b97494e5593817602dd93341caff15a856fc7470c48798",
+      "eligible": true
+    },
+    {
+      "race_id": "202605050701",
+      "date": "2026-11-28",
+      "runners": 12,
+      "reasons": [
+        "NO_ORIGINAL_OFFICIAL_ANNUAL_RESULT_PDF_YET"
+      ],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": null,
+      "eligible": false
+    },
+    {
+      "race_id": "202605050702",
+      "date": "2026-11-28",
+      "runners": 15,
+      "reasons": [
+        "NO_ORIGINAL_OFFICIAL_ANNUAL_RESULT_PDF_YET"
+      ],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": null,
+      "eligible": false
+    },
+    {
+      "race_id": "202605050703",
+      "date": "2026-11-28",
+      "runners": 18,
+      "reasons": [
+        "NO_ORIGINAL_OFFICIAL_ANNUAL_RESULT_PDF_YET"
+      ],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": null,
+      "eligible": false
+    },
+    {
+      "race_id": "202605050704",
+      "date": "2026-11-28",
+      "runners": 10,
+      "reasons": [
+        "NO_ORIGINAL_OFFICIAL_ANNUAL_RESULT_PDF_YET"
+      ],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": null,
+      "eligible": false
+    },
+    {
+      "race_id": "202605050705",
+      "date": "2026-11-28",
+      "runners": 12,
+      "reasons": [
+        "NO_ORIGINAL_OFFICIAL_ANNUAL_RESULT_PDF_YET"
+      ],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": null,
+      "eligible": false
+    },
+    {
+      "race_id": "202605050706",
+      "date": "2026-11-28",
+      "runners": 8,
+      "reasons": [
+        "NO_ORIGINAL_OFFICIAL_ANNUAL_RESULT_PDF_YET"
+      ],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": null,
+      "eligible": false
+    },
+    {
+      "race_id": "202605050707",
+      "date": "2026-11-28",
+      "runners": 12,
+      "reasons": [
+        "NO_ORIGINAL_OFFICIAL_ANNUAL_RESULT_PDF_YET"
+      ],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": null,
+      "eligible": false
+    },
+    {
+      "race_id": "202605050708",
+      "date": "2026-11-28",
+      "runners": 15,
+      "reasons": [
+        "NO_ORIGINAL_OFFICIAL_ANNUAL_RESULT_PDF_YET"
+      ],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": null,
+      "eligible": false
+    },
+    {
+      "race_id": "202605050709",
+      "date": "2026-11-28",
+      "runners": 14,
+      "reasons": [
+        "NO_ORIGINAL_OFFICIAL_ANNUAL_RESULT_PDF_YET"
+      ],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": null,
+      "eligible": false
+    },
+    {
+      "race_id": "202605050710",
+      "date": "2026-11-28",
+      "runners": 16,
+      "reasons": [
+        "NO_ORIGINAL_OFFICIAL_ANNUAL_RESULT_PDF_YET"
+      ],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": null,
+      "eligible": false
+    },
+    {
+      "race_id": "202605050711",
+      "date": "2026-11-28",
+      "runners": 18,
+      "reasons": [
+        "NO_ORIGINAL_OFFICIAL_ANNUAL_RESULT_PDF_YET"
+      ],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": null,
+      "eligible": false
+    },
+    {
+      "race_id": "202605050712",
+      "date": "2026-11-28",
+      "runners": 18,
+      "reasons": [
+        "NO_ORIGINAL_OFFICIAL_ANNUAL_RESULT_PDF_YET"
+      ],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": null,
+      "eligible": false
+    },
+    {
+      "race_id": "202608050701",
+      "date": "2026-11-28",
+      "runners": 16,
+      "reasons": [
+        "NO_ORIGINAL_OFFICIAL_ANNUAL_RESULT_PDF_YET"
+      ],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": null,
+      "eligible": false
+    },
+    {
+      "race_id": "202608050702",
+      "date": "2026-11-28",
+      "runners": 12,
+      "reasons": [
+        "NO_ORIGINAL_OFFICIAL_ANNUAL_RESULT_PDF_YET"
+      ],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": null,
+      "eligible": false
+    },
+    {
+      "race_id": "202608050703",
+      "date": "2026-11-28",
+      "runners": 16,
+      "reasons": [
+        "NO_ORIGINAL_OFFICIAL_ANNUAL_RESULT_PDF_YET"
+      ],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": null,
+      "eligible": false
+    },
+    {
+      "race_id": "202608050704",
+      "date": "2026-11-28",
+      "runners": 7,
+      "reasons": [
+        "NO_ORIGINAL_OFFICIAL_ANNUAL_RESULT_PDF_YET"
+      ],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": null,
+      "eligible": false
+    },
+    {
+      "race_id": "202608050705",
+      "date": "2026-11-28",
+      "runners": 13,
+      "reasons": [
+        "NO_ORIGINAL_OFFICIAL_ANNUAL_RESULT_PDF_YET"
+      ],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": null,
+      "eligible": false
+    },
+    {
+      "race_id": "202608050706",
+      "date": "2026-11-28",
+      "runners": 16,
+      "reasons": [
+        "NO_ORIGINAL_OFFICIAL_ANNUAL_RESULT_PDF_YET"
+      ],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": null,
+      "eligible": false
+    },
+    {
+      "race_id": "202608050707",
+      "date": "2026-11-28",
+      "runners": 18,
+      "reasons": [
+        "NO_ORIGINAL_OFFICIAL_ANNUAL_RESULT_PDF_YET"
+      ],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": null,
+      "eligible": false
+    },
+    {
+      "race_id": "202608050708",
+      "date": "2026-11-28",
+      "runners": 15,
+      "reasons": [
+        "NO_ORIGINAL_OFFICIAL_ANNUAL_RESULT_PDF_YET"
+      ],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": null,
+      "eligible": false
+    },
+    {
+      "race_id": "202608050709",
+      "date": "2026-11-28",
+      "runners": 13,
+      "reasons": [
+        "NO_ORIGINAL_OFFICIAL_ANNUAL_RESULT_PDF_YET"
+      ],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": null,
+      "eligible": false
+    },
+    {
+      "race_id": "202608050710",
+      "date": "2026-11-28",
+      "runners": 15,
+      "reasons": [
+        "NO_ORIGINAL_OFFICIAL_ANNUAL_RESULT_PDF_YET"
+      ],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": null,
+      "eligible": false
+    },
+    {
+      "race_id": "202608050711",
+      "date": "2026-11-28",
+      "runners": 11,
+      "reasons": [
+        "NO_ORIGINAL_OFFICIAL_ANNUAL_RESULT_PDF_YET"
+      ],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": null,
+      "eligible": false
+    },
+    {
+      "race_id": "202608050712",
+      "date": "2026-11-28",
+      "runners": 18,
+      "reasons": [
+        "NO_ORIGINAL_OFFICIAL_ANNUAL_RESULT_PDF_YET"
+      ],
+      "missing_horses": [],
+      "missing_started_jockeys": [],
+      "official_result_sha256": null,
+      "eligible": false
+    }
+  ],
+  "updated_db_sha256": "d7a0adca2f6c04f3d0c5461858cd208f455b851143d30df4abca6be859d10d8d"
+}

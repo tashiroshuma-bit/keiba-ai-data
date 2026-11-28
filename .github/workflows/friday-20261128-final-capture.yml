@@ -1,7 +1,7 @@
 name: JRA Nov 28 independent official result and registration evidence
 on:
   pull_request:
-    types: [opened]
+    types: [opened, synchronize]
     paths:
       - 'scripts/friday_20261128_registry_capture.py'
       - '.github/workflows/friday-20261128-final-capture.yml'
@@ -24,7 +24,8 @@ jobs:
         run: python scripts/friday_20261128_pdf_stage.py evidence /tmp/official-pdf
       - name: Verify explicit horse registration number evidence from JRA classic entry PDFs
         run: python scripts/friday_20261128_registry_capture.py evidence /tmp/registry-pdf
-      - uses: actions/upload-artifact@v4
+      - if: always()
+        uses: actions/upload-artifact@v4
         with:
           name: friday-20261128-final-evidence
           path: evidence/

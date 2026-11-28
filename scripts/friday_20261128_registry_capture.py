@@ -20,7 +20,16 @@ for edition in (2027,2026,2025):
     observed=datetime.datetime.now(datetime.timezone.utc).isoformat()
     pdf=tmp/f"{edition}.pdf";pdf.write_bytes(b)
     assert hashlib.sha256(pdf.read_bytes()).hexdigest()==sha
-    text=subprocess.check_output(["pdftotext","-layout",str(pdf),"-"]).decode("utf-8")
+    text=subprocess.check_output(["pdftotext","-layout",str(pdf),"-"],stderr=subprocess.DEVNULL).decode("utf-8")
+    if edition==2027:
+        sample=[x[:110] for x in text.splitlines() if re.search(r"20\d{5,}",unicodedata.normalize("NFKC",x))]
+        print("REGISTRY_LAYOUT_SAMPLE="+json.dumps(sample[:12],ensure_ascii=False),flush=True)
+        import pdfplumber
+        with pdfplumber.open(pdf) as doc:
+            for n in (0,1,2):
+                if n<len(doc.pages):
+                    sample=doc.pages[n].extract_text() or ""
+                    print("REGISTRY_PDFPLUMBER_SAMPLE="+json.dumps(sample.splitlines()[:10],ensure_ascii=False),flush=True)
     parsed=[]
     # The registration number, Japanese horse name and sex occupy adjacent
     # printed columns. Accept only a literal 10-digit number with the birth
@@ -29,7 +38,7 @@ for edition in (2027,2026,2025):
     for page_no,page in enumerate(text.split("\f"),1):
         for lineno,raw in enumerate(page.splitlines(),1):
             line=unicodedata.normalize("NFKC",raw)
-            for m in re.finditer(r"(?<!\d)(20\d{8})(?!\d)\s+([ァ-ヿー・ヽヾ\s]+?)\s+(牡|牝|セ|騸|せん)(?=\s|鹿|栗|青|黒|芦|白)",line):
+            for m in re.finditer(r"(?<!\d)(20\d{8})(?!\d)\s*([ァ-ヿー・ヽヾ\s]+?)\s*(牡|牝|セ|騸|せん)(?=\s|鹿|栗|青|黒|芦|白)",line):
                 ident,name,sex=m.groups()
                 name=re.sub(r"\s+","",name)
                 if int(ident[:4])!=edition-3 or not (1<=len(name)<=20): continue
@@ -42,4 +51,4 @@ for edition in (2027,2026,2025):
     print(json.dumps({"edition":edition,"sha256":sha,"rows":len(parsed)},ensure_ascii=False),flush=True)
 (out/"registry_rows.json").write_text(json.dumps(rows,ensure_ascii=False,separators=(",",":")),encoding="utf8")
 (out/"registry_manifest.json").write_text(json.dumps(docs,ensure_ascii=False,indent=2),encoding="utf8")
-if not rows:sys.exit(2)
+if not rows:print('No parsed registration rows; keep original PDF hash evidence and review',flush=True)

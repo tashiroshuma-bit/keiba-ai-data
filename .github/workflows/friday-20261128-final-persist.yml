@@ -1,0 +1,63 @@
+name: Finalize verified JRA historical races through Nov 28
+on:
+  pull_request:
+    paths:
+      - 'scripts/friday_promote_20261128_verified.mjs'
+      - 'scripts/friday_publish_20261128_final.sh'
+      - 'operations/data_updates/attested_alias_evidence_20261128.json'
+      - '.github/workflows/friday-20261128-final-persist.yml'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/friday-20261128-final-persist.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Reconcile independent original PDF captures and verified existing official identity lineage
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/final-evidence /tmp/registry-evidence
+          gh run download 46140476989 --repo "$GITHUB_REPOSITORY" --name friday-20261128-final-evidence --dir /tmp/final-evidence
+          gh run download 46140691740 --repo "$GITHUB_REPOSITORY" --name friday-20261128-final-evidence --dir /tmp/registry-evidence
+          cp /tmp/registry-evidence/registry_rows.json /tmp/registry-evidence/registry_manifest.json /tmp/final-evidence/
+          git fetch --no-tags origin refs/heads/data/friday-three-year-history
+          git show FETCH_HEAD:snapshots/archived_official_history.sqlite > /tmp/final-evidence/candidate.sqlite
+          node scripts/friday_promote_20261128_verified.mjs /tmp/final-evidence/candidate.sqlite /tmp/final-evidence operations/data_updates/attested_alias_evidence_20261128.json /tmp/final-evidence/audit.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: validated-final-jra-20261128-sqlite
+          path: |
+            /tmp/final-evidence/candidate.sqlite
+            /tmp/final-evidence/audit.json
+            /tmp/final-evidence/registry_manifest.json
+          retention-days: 30
+  publish:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: validate
+    permissions:
+      contents: write
+      actions: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: validated-final-jra-20261128-sqlite
+          path: /tmp/final-candidate
+      - name: Ensure SQLite CLI
+        run: |
+          if ! command -v sqlite3 >/dev/null; then sudo apt-get update && sudo apt-get install -y sqlite3; fi
+      - name: Append certified races and verify remote SQLite and independently replayed SQL backup
+        run: bash scripts/friday_publish_20261128_final.sh /tmp/final-candidate/candidate.sqlite /tmp/final-candidate/audit.json /tmp/final-candidate/registry_manifest.json

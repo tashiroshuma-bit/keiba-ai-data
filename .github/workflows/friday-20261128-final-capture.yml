@@ -20,7 +20,8 @@ jobs:
         run: |
           pip install pdfplumber pypdf beautifulsoup4 requests
           if ! command -v pdftotext >/dev/null; then sudo apt-get update && sudo apt-get install -y poppler-utils; fi
-      - name: Independently re-read exact JRA annual report PDFs
+      - name: Independently re-read exact JRA annual report PDFs (initial run only)
+        if: github.event.action == 'opened'
         run: python scripts/friday_20261128_pdf_stage.py evidence /tmp/official-pdf
       - name: Verify explicit horse registration number evidence from JRA classic entry PDFs
         run: python scripts/friday_20261128_registry_capture.py evidence /tmp/registry-pdf

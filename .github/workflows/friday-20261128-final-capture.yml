@@ -1,0 +1,31 @@
+name: JRA Nov 28 independent official result and registration evidence
+on:
+  pull_request:
+    types: [opened]
+    paths:
+      - 'scripts/friday_20261128_registry_capture.py'
+      - '.github/workflows/friday-20261128-final-capture.yml'
+permissions:
+  contents: read
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install existing parser and Poppler
+        run: |
+          pip install pdfplumber pypdf beautifulsoup4 requests
+          if ! command -v pdftotext >/dev/null; then sudo apt-get update && sudo apt-get install -y poppler-utils; fi
+      - name: Independently re-read exact JRA annual report PDFs
+        run: python scripts/friday_20261128_pdf_stage.py evidence /tmp/official-pdf
+      - name: Verify explicit horse registration number evidence from JRA classic entry PDFs
+        run: python scripts/friday_20261128_registry_capture.py evidence /tmp/registry-pdf
+      - uses: actions/upload-artifact@v4
+        with:
+          name: friday-20261128-final-evidence
+          path: evidence/
+          retention-days: 30
